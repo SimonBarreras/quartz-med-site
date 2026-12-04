@@ -4,7 +4,7 @@ course: FMCII (From the Molecule to the Cell II)
 topic: "Microorganisms of clinical relevance: bacteria, virus, fungi and parasites (teaching guide programme item; no numeric codes). Slide title: Clinically Relevant Microorganisms: Bacteria-II (class 2 of his 10)"
 lecturer: Tomás Maira Litrán (microbiology)
 date: 2026-11-23
-transcripts: ["bacteria 2 cutoff .txt", "bacteria 2 continuation .txt"]
+transcripts: ["bacteria 2 cutoff .txt", "bacteria 2 continuation .txt", "VIRUS.txt" (section 12 only)]
 ---
 # FMCII Clinically relevant microorganisms, bacteria II
 
@@ -12,7 +12,7 @@ transcripts: ["bacteria 2 cutoff .txt", "bacteria 2 continuation .txt"]
 - [[Universidad de Navarra/Medical Degree/Year 1/Transcripts/FMCII/bacteria 2 cutoff .txt|FMCII/bacteria 2 cutoff]] (part 1): from "bacteria, it will be class two of three" (periplasmic space) to the start of pili. Sections 1-5.
 - [[Universidad de Navarra/Medical Degree/Year 1/Transcripts/FMCII/bacteria 2 continuation .txt|FMCII/bacteria 2 continuation]] (part 2): from the middle of the oxygen-requirements slide (facultative anaerobes) to "I will leave it here and then we will continue". Sections 8-11. The 17 repeated "Thank you" lines at the end are a transcription artefact (dropped).
 - **Gap between the two files:** pili, flagella, the two types of metabolism and the first rows of the oxygen table (obligate aerobes) [Slides p7-8]. Filled from the slides only, marked **[Slides only]** (sections 6-7).
-- **Not lectured yet:** endospores and sporulation [Slides p13-15]; probably next class (Bacteria III). Listed in section 12.
+- **Endospores, lectured later:** they were not reached in this class, nor in Bacteria III. He finally taught them at the **start of the virus class on Tue 1 Dec 2026**, saying "we have left [this] from class number two". That part of [[Universidad de Navarra/Medical Degree/Year 1/Transcripts/FMCII/VIRUS.txt|FMCII/VIRUS]] is written up in section 12 below; the rest of that file is [[FMCII Clinically relevant microorganisms, viruses]].
 - **Transcription errors corrected:** "periplasmic" ("periplastic", "peripasmic"), "Escherichia coli" ("serice of poly", "Cheritia coli"), "Gram" ("grand", "ground", "gran"), "peptidoglycan" ("glycan", "rachan", "peptidylylylacra", "petroglycan"), "mycolic acids", "arabinogalactan" ("aromino galactam"), "lipoarabinomannan" ("lipo-arbenomannan"), "sterols" ("estrol"), "pleomorphic" ("preomorphic"), "agar plates" ("egg herbates"), "Staphylococcus aureus / Streptococcus pyogenes" ("Staphylococcus myogenes"), "virulent" ("biline"), "Haemophilus influenzae" ("Amophilus"), "Bacillus anthracis" ("vaselius"), "Yersinia pestis" ("gercylia"), "bubonic plague" ("bubonic clay"), "conjugate" ("contubate"), "biofilms" ("biofix", "biofins", "biofremium"), "pacemakers" ("peacemakers").
 - **Transcription errors not settled:** see the [verify] items in sections 9 and 11 (bacterial species names for the generation times; "60-philosis").
 
@@ -220,10 +220,53 @@ The recording breaks here ("another structure outside the cell wall... is the pi
 - Problem: biofilms are **recalcitrant**, difficult to eliminate [Slides p11: protected from desiccation, antimicrobials, the immune system and antibiotics: recalcitrant infections].
 - [Lucía p20-21] Biofilm growth can cause **chronic infection**, increases virulence, protects against the immune system and complement; cells at the bottom grow more slowly (less access to nutrients), so are less sensitive to antibiotics.
 
-## 12. [Slides only] Endospores: not lectured yet [Slides p13-15]
-On the slides after the point where he stopped; expect them next class. Listed so the note is complete:
-- **Endospores**: dormant, tough, non-reproductive structures of certain **Gram-positives** (***Bacillus***, ***Clostridium***), formed in response to unfavourable conditions (e.g. nutrient limitation). Resist **heat, desiccation, UV light, radiation, chemical agents, enzymes**. Position, shape and size of the spore in the cell help identify the bacterium.
-- **Sporulation**: generally **6-8 hours**; normally begins when growth stops for lack of nutrients; complex multistage process.
-- **Layers** (outside in): **exosporium**, **protein coat** (keratin-like), outer membrane, **cortex** (loosely cross-linked, modified peptidoglycan), spore wall (normal peptidoglycan), inner membrane, **core**. Core: complete chromosome, minimal proteins and ribosomes, **SASPs**, high **Ca-dipicolinic acid (Ca-DPA)**, very low water, thermostable enzymes, impermeable layers.
-- **Clinically relevant spore formers:** *Bacillus anthracis* (anthrax; bioterrorism, 2001 attack), *Clostridium tetani* (tetanus), *Clostridioides difficile* (antibiotic-associated diarrhoea), *Clostridium perfringens* (gas gangrene, food poisoning), *Clostridium botulinum* (botulism, food spoilage). Hard to combat because the spores are hard to kill: **autoclaves** to sterilize material with spores.
+## 12. Endospores [Slides p13-15; lectured 1 Dec 2026]
+Taught at the **start of the virus class** (1 Dec), not in this one. Source for this section: the opening of [[Universidad de Navarra/Medical Degree/Year 1/Transcripts/FMCII/VIRUS.txt|FMCII/VIRUS]], plus these slides.
+
+### 12a. What they are
+- **Endospores** are produced by a **vegetative cell**, then **released into the environment**, where they **survive for years, decades, even centuries**. When conditions improve they **germinate back** into the vegetative cell.
+- **Sporulation and germination are opposite processes.**
+- [Slides p13] Dormant, tough, non-reproductive structures of certain **Gram-positives** (***Bacillus***, ***Clostridium***), resisting **heat, desiccation, UV light, radiation, chemical agents and enzymes**.
+- **Under the microscope they are refractile**, that is **shiny**.
+- **Why they matter:** "endospores are not a curiosity in microbiology". They cause **serious infections**, including **anthrax** and **hospital-acquired diarrhoeal infection**, and are **difficult to eradicate**.
+
+### 12b. Position and shape identify the organism
+- The spore can be **central**, **terminal** (at the very end) or **subterminal** (in between), and some have **distinctive shapes**, one of which he described as looking like **a spoon**.
+- **Because of those features many spore-forming bacteria can be identified quickly.** [Slides p13] position, shape and size help identify the bacterium.
+
+### 12c. The trigger
+- **The primary trigger is lack of nutrients:** "when the cells sense [the absence of] nutrients, they sporulate".
+- Other stresses he listed: **heat, UV exposure, chemicals, desiccation**.
+- [Slides p14] **Sporulation takes 6-8 hours**; it normally begins when growth stops for lack of nutrients, and is a complex multistage process.
+
+### 12d. Layers, from outside in
+| Layer | What it is |
+|---|---|
+| **Exosporium** | A **very thin protein coat**, the outermost layer |
+| **Protein coat** | Made of a protein **similar to keratin** |
+| **Outer membrane** | |
+| **Cortex** | **Modified peptidoglycan** (see below) |
+| **Spore wall** | **Regular peptidoglycan** |
+| **Inner membrane** | He compared the two-membrane arrangement to a **Gram-negative** envelope |
+| **Core** | The contents (see below) |
+
+- **What makes the cortex peptidoglycan special:** in ordinary peptidoglycan essentially **all the tetrapeptide side chains are cross-linked**; in the cortex **only about 30%** are, and the remaining muramic acid residues carry **L-alanine or lactic acid** instead.
+- **Why that matters: it makes the cortex more flexible and less cross-linked**, which is **needed for germination**: "it has to be flexible when the cell has to germinate".
+
+### 12e. The core
+- **Nucleic acid** (the chromosome), **ribosomes** and **essential enzymes**.
+- **SASPs**, the **small acid-soluble DNA-binding proteins**: they **coat the DNA** and **protect it against radiation, desiccation and enzymes**.
+- **Dipicolinic acid complexed with calcium**: up to **25% of the dry weight of the core**. Its role is to **exclude water**, so the spore is a **very low water content structure**.
+- [Slides p15] also lists **thermostable enzymes** and the **impermeable layers**.
+
+### 12f. Clinically relevant spore formers
+| Organism | Disease |
+|---|---|
+| ***Bacillus anthracis*** | **Anthrax.** His aside: the **2001 letters attack in the United States**, powder sent to politicians and journalists, **five people died** |
+| ***Clostridium tetani*** | **Tetanus** |
+| ***Clostridioides difficile*** | **Diarrhoea in hospitalized patients** |
+| ***Clostridium perfringens*** | **Gas gangrene** and **food poisoning** |
+| ***Clostridium botulinum*** | **Botulism**, a problem for the **food industry** |
+
+- **They are very difficult to kill:** you only get rid of them by **autoclaving** the material.
 - [Lucía p6] Also *Bacillus cereus* (uncooked rice). See the slides for the figures.

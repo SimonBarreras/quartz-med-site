@@ -1,5 +1,5 @@
 # Apoptosis Quiz: Study Notes
-
+#unav #medicine #fmci 
 Oct 16, 2026 · @simon
 
 The 20 questions from the Aula Virtual apoptosis quiz. The platform had not released the official answers yet, so the answers below are worked out from standard cell biology. Check them against the official key once grades are published.
