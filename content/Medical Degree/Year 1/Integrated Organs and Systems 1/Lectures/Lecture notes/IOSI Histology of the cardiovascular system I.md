@@ -26,7 +26,7 @@ Marking: **[Slides]** = lecture slides. **[Lucía]** = Lucía's IOS I notes. **[
 - **Elastic vs muscular artery: "from a practical point of view... this is the most important thing": whether you can see elastic lamellae in the tunica media.**
 - **Arteriole vs small muscular artery:** count the layers of smooth muscle (1-2 = arteriole; 3 or more = muscular artery), counting the levels of nuclei.
 - Get used to **longitudinal** as well as cross sections of vessels.
-- Admin: three histology sessions on the cardiovascular system (heart, blood vessels, lymphatic system). **Next session: 4 December.**
+- Admin: three histology sessions on the cardiovascular system (heart, blood vessels, lymphatic system). **Next session: 4 December.** In the event that session covered the rest of the block on its own: see [[IOSI Histology of the cardiovascular system II]].
 
 ## 1. Components of the cardiovascular system [Slides]
 1. **Heart**: the pump that sends blood to all tissues and organs.

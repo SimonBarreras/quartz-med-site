@@ -159,4 +159,4 @@ Setup: a **pipe, no gravity, no friction**, with the fluid **free to move**, pus
 ## 10. The closing question (answered next session)
 - Setup: a fluid moving from a wide section into a narrow one. By section 8 it **accelerates**, so its **kinetic energy is higher** in the narrow section.
 - **The question: where does that energy come from?** "You should be extracting this energy from somewhere."
-- He left it there as the **starting point of the next session**. [Lucía p27] takes it up as **mechanical energy and the Bernoulli equation**.
+- He left it there as the **starting point of the next session**, which is [[IOSI Biophysics blood circulation II]]: the answer is that **the pressure does the work**, and the derivation ends in the **Bernoulli equation**. [Lucía p27] takes it up as **mechanical energy and the Bernoulli equation**.

@@ -17,7 +17,7 @@ transcripts: ["CANMED ROLES.txt", "Audio Clip 2.txt"]
 ## Resources
 - Slides: will be on ADI ("you'll have all the slides from all the professors"). None in the vault.
 - Reading: a paper on **dignity** by a friend of his, Harvey (surname transcribed "Chachanov" **[verify]**), "the ABCD of dignity", to be shared as a PDF: "at some point in the next six years, read this paper."
-- Film: title transcribed "Quixote" **[verify]** (a literature professor, expert in Shakespeare, with advanced ovarian cancer), shown in clips; used in his optional six-day course on decision making ("Optativa").
+- Film: **settled. It is *Wit*** (Spanish title *Amar la vida*), which he used again and at length in the next workshop: a **professor of seventeenth-century poetry**, not Shakespeare, **with advanced metastatic ovarian cancer**. Shown in clips; used in his optional six-day course on decision making ("Optativa"). See [[POM The patient-doctor relationship and professionalism]].
 - Video by ChenMed on physician burnout; clip from **Patch Adams**.
 
 Marking: **[check]** = sources conflict (named). **[verify]** = looks wrong or garbled, and no vault source settles it. There are no slides, official notes or Lucía notes for POM in the vault.
