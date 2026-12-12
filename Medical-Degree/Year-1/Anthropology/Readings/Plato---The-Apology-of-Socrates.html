@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><script>(function(){try{var p=window.location.pathname;if(p.indexOf('password-gate')===-1&&sessionStorage.getItem('med_auth')!=='1'){window.location.replace('/quartz-med-site/static/password-gate.html');}}catch(e){}})();</script><title>Plato - The Apology of Socrates | Medicine Notes</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Medicine Notes"/><meta property="og:title" content="Plato - The Apology of Socrates | Medicine Notes"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Plato - The Apology of Socrates | Medicine Notes"/><meta name="twitter:description" content="Plato, The Apology of Socrates (reading for Ch.1) Links: Ch.1 slides notes | Anthropology overview Markers: [Reading] = Plato’s text."/><meta property="og:description" content="Plato, The Apology of Socrates (reading for Ch.1) Links: Ch.1 slides notes | Anthropology overview Markers: [Reading] = Plato’s text."/><meta property="og:image:alt" content="Plato, The Apology of Socrates (reading for Ch.1) Links: Ch.1 slides notes | Anthropology overview Markers: [Reading] = Plato’s text."/><meta property="og:image" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta property="og:image:url" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta name="twitter:image" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="simonbarreras.github.io/quartz-med-site"/><meta property="og:url" content="https://simonbarreras.github.io/quartz-med-site/Medical-Degree/Year-1/Anthropology/Readings/Plato---The-Apology-of-Socrates"/><meta property="twitter:url" content="https://simonbarreras.github.io/quartz-med-site/Medical-Degree/Year-1/Anthropology/Readings/Plato---The-Apology-of-Socrates"/><link rel="icon" href="../../../../static/icon.png"/><meta name="description" content="Plato, The Apology of Socrates (reading for Ch.1) Links: Ch.1 slides notes | Anthropology overview Markers: [Reading] = Plato’s text."/><meta name="generator" content="Quartz"/><link href="../../../../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvcXVhcnR6LW1lZC1zaXRlL3F1YXJ0ei1tZWQtc2l0ZS9xdWFydHovY29tcG9uZW50cy9zdHlsZXMiLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../../../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../../../../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://simonbarreras.github.io/quartz-med-site/index.xml"/></head><body data-slug="Medical-Degree/Year-1/Anthropology/Readings/Plato---The-Apology-of-Socrates"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../../../..">Medicine Notes</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-7"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-7" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../Medical-Degree/">Medical Degree</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../Medical-Degree/Year-1/">Year 1</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../Medical-Degree/Year-1/Anthropology/">Anthropology</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../Medical-Degree/Year-1/Anthropology/Readings/">Readings</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Plato   The Apology of Socrates</a></div></nav><h1 class="article-title">Plato - The Apology of Socrates</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-12T08:05:24.000Z">Dec 12, 2026</time><span>20 min read</span></p><ul class="tags"><li><a href="../../../../tags/unav" class="internal tag-link">unav</a></li><li><a href="../../../../tags/anthropology" class="internal tag-link">anthropology</a></li><li><a href="../../../../tags/philosophy" class="internal tag-link">philosophy</a></li><li><a href="../../../../tags/socrates" class="internal tag-link">socrates</a></li><li><a href="../../../../tags/plato" class="internal tag-link">plato</a></li><li><a href="../../../../tags/reading-notes" class="internal tag-link">reading-notes</a></li></ul></div></div><article class="popover-hint"><h1 id="plato-the-apology-of-socrates-reading-for-ch1">Plato, The Apology of Socrates (reading for Ch.1)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#plato-the-apology-of-socrates-reading-for-ch1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p><strong>Links:</strong> <a href="../../../../Universidad-de-Navarra/Medical-Degree/Year-1/Anthropology/Ch-1-How-can-we-know-about-Human-Beings" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/Anthropology/Ch-1-How-can-we-know-about-Human-Beings">Ch.1 slides notes</a> | <a href="../../../../Universidad-de-Navarra/Medical-Degree/Year-1/Anthropology/Anthropology-overview" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/Anthropology/Anthropology-overview">Anthropology overview</a></p>
+<p><strong>Markers:</strong> [Reading] = Plato’s text. [Editor] = the section summaries printed in your edition (italic headers before each section). [Slides] = Ch.1 PowerPoint. [Analysis] = my own evaluation for debate prep, not in the course material; check it against what the lecturer said in class.</p>
+<p>References are Stephanus numbers (e.g. 21a), the marginal numbers in your PDF. Use them in the exam: they are the standard way to cite Plato.</p>
+<hr/>
+<h2 id="0-what-the-text-is">0. What the text is<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#0-what-the-text-is" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] Socrates’ defence speech at his trial in Athens. He is 70 and it is his first time in court (17d).</li>
+<li>Three speeches:
+<ol>
+<li><strong>Defence speech</strong> (17a-35d) <span>→</span> verdict: guilty, by a narrow margin (if 30 votes had switched he would have been acquitted, 36a).</li>
+<li><strong>Counter-penalty speech</strong> (35e-38b) <span>→</span> prosecution asks for death; Socrates first proposes free meals in the Prytaneum, then a fine. Verdict: death, by a larger majority [Editor: over two-thirds].</li>
+<li><strong>Address after sentence</strong> (38c-42a): prophecy to those who condemned him; reflection on death to those who acquitted him.</li>
+</ol>
+</li>
+<li><strong>Accusers:</strong> Meletus (on behalf of the poets), Anytus (craftsmen/professional men and politicians), Lycon (orators) (23e-24a).</li>
+<li><strong>The formal charge</strong> (24b-c): Socrates is guilty of (1) corrupting the young and (2) not believing in the gods the city recognizes but in new supernatural things (daimonia) of his own.</li>
+</ul>
+<h2 id="1-introduction-truth-vs-rhetoric-17a-18a">1. Introduction: truth vs rhetoric (17a-18a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-introduction-truth-vs-rhetoric-17a-18a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] The accusers warned the jury that Socrates is a clever speaker. He replies he is no orator, unless “orator” means someone who speaks the truth.</li>
+<li>He asks to speak in his usual conversational style, as a foreigner would be allowed his own dialect.</li>
+<li>Key principle: the juror’s duty is to judge whether the claims are <strong>just</strong>; the speaker’s duty is to speak the <strong>truth</strong> (18a).</li>
+<li>[Analysis] This sets the theme of the whole speech: persuasion by argument and truth vs persuasion by emotion and style. It returns in section L (no pity appeals) and in 38d-e (condemned for lack of “effrontery”, not lack of arguments). Irony: the opening is itself a skilful rhetorical move.</li>
+</ul>
+<h2 id="2-the-old-accusers-and-the-rumours-18a-20c">2. The “old accusers” and the rumours (18a-20c)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-the-old-accusers-and-the-rumours-18a-20c" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] Socrates fears the old, anonymous accusers more than Anytus and co. They spread rumours for years, to jurors who heard them as children, and cannot be cross-examined. The only one he can name is “a playwright” (Aristophanes, the <em>Clouds</em>, 19c).</li>
+<li>The old “charge” (19b): he investigates things below the earth and in the sky, and makes the weaker argument defeat the stronger, and teaches this.</li>
+<li>[Editor] i.e. he is confused with (i) the <strong>Presocratic natural philosophers</strong> (physical rather than divine explanations of phenomena, which implies atheism, 18c) and (ii) the <strong>sophists</strong> (paid teachers of rhetoric).</li>
+<li>His replies:
+<ul>
+<li>He takes no interest in natural philosophy, and asks the jurors who have heard him to confirm he never discussed it (19c-d).</li>
+<li>He is not a paid teacher (19d-20c). The sophists Gorgias, Prodicus, Hippias charge fees. Story of <strong>Callias</strong>: a horse or calf has an expert trainer; who is the expert in human and civic virtue? Callias names Evenus of Paros, 500 drachmae. Socrates (ironically) congratulates Evenus if he truly has this art; he himself does not.</li>
+</ul>
+</li>
+<li>[Analysis] The Callias story introduces the <strong>expertise analogy</strong> (trainer of horses vs trainer of humans) that Socrates later turns against Meletus (25a-b).</li>
+</ul>
+<h2 id="3-the-delphic-oracle-and-human-wisdom-20c-23c---the-core-of-the-text">3. The Delphic oracle and “human wisdom” (20c-23c) - the core of the text<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-the-delphic-oracle-and-human-wisdom-20c-23c---the-core-of-the-text" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="31-the-oracle">3.1 The oracle<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#31-the-oracle" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>[Reading] His reputation comes from “a kind of wisdom”: <strong>human wisdom</strong> (20d), as opposed to a wisdom “more than human” that he does not have.</li>
+<li>Chaerephon asked the oracle at Delphi whether anyone was wiser than Socrates. The priestess answered: no one (21a).</li>
+<li>Socrates’ puzzle: he knows he is not wise, but the god cannot lie (21b). So he sets out to <strong>test (refute) the oracle</strong> by finding someone wiser.</li>
+</ul>
+<h3 id="32-the-investigation-three-groups">3.2 The investigation (three groups)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#32-the-investigation-three-groups" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Group</th><th>What he found</th><th>Their failing</th><th>Result</th></tr></thead><tbody><tr><td><strong>Politicians</strong> (21b-e)</td><td>Thought wise by others and especially by themselves, but were not</td><td>Think they know what they do not know</td><td>Resentment; Socrates is wiser “to this small extent”: he does not think he knows what he does not know (21d)</td></tr><tr><td><strong>Poets</strong> (22a-c)</td><td>Bystanders could explain the poems better than their authors</td><td>Write by instinct or <strong>inspiration</strong>, like seers, not by wisdom; and because they are poets they think they understand everything else</td><td>Same advantage as with the politicians</td></tr><tr><td><strong>Craftsmen</strong> (22c-e)</td><td>Really do know things Socrates does not; to that extent wiser than him</td><td>Because of their technical skill they think they understand the most important matters too; this error “eclipsed” their real wisdom</td><td>Socrates prefers to be as he is: neither wise with their wisdom nor ignorant with their ignorance (22e)</td></tr></tbody></table></div>
+<ul>
+<li>[Reading] Observation: those with the greatest reputations were the most deficient; supposedly inferior people had more good sense (22a).</li>
+</ul>
+<h3 id="33-interpretation-of-the-oracle-23a-b">3.3 Interpretation of the oracle (23a-b)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#33-interpretation-of-the-oracle-23a-b" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>[Reading] Real wisdom belongs to the god; human wisdom has little or no value. The god uses Socrates’ name as an example: the wisest human is the one who, like Socrates, realizes that he is worthless with respect to wisdom.</li>
+<li>He continues the examinations “in obedience to the divine command” to “assist the god” (23b), which has left him in <strong>extreme poverty</strong> and with no time for politics.</li>
+</ul>
+<h3 id="34-socratic-ignorance-the-key-formula">3.4 Socratic ignorance: the key formula<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#34-socratic-ignorance-the-key-formula" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>“I do not think that I know what I do not know” (21d).</strong> [Slides] restate it as: Socrates’ wisdom = awareness of the limitations of one’s knowledge.</li>
+<li>[Analysis] Be precise: Socrates does <strong>not</strong> say “I know that I know nothing” (that is a later slogan). He says he does not <em>claim</em> knowledge he lacks. He even claims some knowledge: craftsmen know things; and at 29b he says he <strong>knows</strong> that doing wrong and disobeying one’s superior is bad and dishonourable.</li>
+</ul>
+<h3 id="35-consequences-23c-24b">3.5 Consequences (23c-24b)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#35-consequences-23c-24b" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>[Reading] Wealthy young men with leisure follow him of their own accord and imitate his questioning. Their victims get angry at Socrates, not at themselves, and fall back on the stock charges against philosophers (things in the sky, no gods, weaker argument). He insists his plain speaking is the cause of his unpopularity, which shows he is telling the truth (24a).</li>
+<li>[Editor] the bystanders assume that if he refutes someone on a subject he must know the subject himself (23a).</li>
+</ul>
+<h2 id="4-cross-examination-of-meletus-24b-28a">4. Cross-examination of Meletus (24b-28a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-cross-examination-of-meletus-24b-28a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="41-argument-1-who-improves-the-young-24c-25c">4.1 Argument 1: who improves the young? (24c-25c)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#41-argument-1-who-improves-the-young-24c-25c" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>[Reading] Meletus says “the laws”, then the jurors, spectators, Council, Assembly: everyone in Athens improves the young except Socrates.</li>
+<li><strong>Horse analogy:</strong> with horses, only one or a few (trainers) improve them; most people who handle them do harm. So it would be strange if, with the young, everyone improved them and only one corrupted them.</li>
+<li>Conclusion: Meletus has never cared about the young; his charge is frivolous (24c, 25c). Note the pun in Greek on Meletus’ name and “care” (not in the translation; [Analysis] mention only if the lecturer did).</li>
+</ul>
+<h3 id="42-argument-2-intentional-or-unintentional-corruption-25c-26a">4.2 Argument 2: intentional or unintentional corruption? (25c-26a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#42-argument-2-intentional-or-unintentional-corruption-25c-26a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>[Reading] Premises: bad people harm those close to them; good people benefit them; nobody wants to be harmed.</li>
+<li>If Socrates corrupted his companions he would risk being harmed by them. Nobody would do this intentionally.</li>
+<li>So either he does not corrupt, or does so unintentionally. If unintentionally, the right response is private instruction, not court, which is a place for punishment, not for teaching (26a).</li>
+</ul>
+<h3 id="43-argument-3-the-atheism-charge-contradicts-itself-26b-28a">4.3 Argument 3: the atheism charge contradicts itself (26b-28a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#43-argument-3-the-atheism-charge-contradicts-itself-26b-28a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>[Reading] Socrates offers Meletus two options: (a) he believes in different gods from the city’s, or (b) no gods at all. Meletus chooses (b): total atheism.</li>
+<li>Meletus adds that Socrates says the sun is a stone and the moon earth. Socrates: you are confusing me with <strong>Anaxagoras</strong>, whose book anyone can buy for a drachma (26d).</li>
+<li><strong>The argument:</strong>
+<ol>
+<li>Nobody believes in “human matters” without believing in humans, in “equine matters” without horses, etc.</li>
+<li>So nobody believes in <strong>supernatural matters (daimonia)</strong> without believing in <strong>supernatural beings (daimones)</strong>.</li>
+<li>The indictment itself says Socrates believes in supernatural matters.</li>
+<li>Supernatural beings are either gods or children of gods.</li>
+<li>Either way, someone who believes in them believes in gods (you cannot believe in the children of gods without gods: like mules without horses and donkeys, 27e).</li>
+<li>So the charge says “Socrates does not believe in gods, but believes in gods”: it contradicts itself (27a).</li>
+</ol>
+</li>
+<li>[Editor] calls this a “suspicious-sounding argument”.</li>
+</ul>
+<h2 id="5-the-soldier-at-his-post-fear-of-death-28a-30c">5. The soldier at his post; fear of death (28a-30c)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-the-soldier-at-his-post-fear-of-death-28a-30c" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] What will condemn him is not Meletus but long-standing slander and jealousy (28a).</li>
+<li><strong>Objection imagined:</strong> are you not ashamed of an activity that risks death? <strong>Reply:</strong> a good man considers only whether he acts justly or unjustly, not life and death (28b).</li>
+<li><strong>Achilles</strong> (son of Thetis) chose to avenge Patroclus knowing he would die, fearing dishonour more than death (28c-d).</li>
+<li><strong>Military analogy:</strong> he held his post at Potidaea, Amphipolis and Delium as ordered; it would be shocking to desert the post the god assigned him, “examining myself and others”, out of fear of death (28e-29a).</li>
+<li><strong>Fear of death = false wisdom (29a-b):</strong> fearing death is thinking you know what you do not know. Nobody knows whether death is the greatest blessing, yet people fear it as if they knew it were the greatest evil. [Slides] quote this passage as Socrates’ answer on whether a soul survives.</li>
+<li><strong>What he does know (29b):</strong> that doing wrong and disobeying one’s superior, god or man, is bad. So he will never fear something that may be a blessing (death) more than evils he knows are evils.</li>
+<li><strong>Hypothetical acquittal on condition he stops philosophizing (29c-30c):</strong> he would refuse. “I owe a greater obedience to God than to you” (29d). He will keep asking Athenians whether they are not ashamed to care for money, reputation and honour and not for truth, understanding and <strong>the perfection of the soul</strong> (29e).</li>
+<li>His message: care first for the soul, not body or possessions; “Wealth does not bring goodness, but goodness brings wealth and every other blessing” (30b). He will not change “even if I have to die a hundred deaths” (30c).</li>
+<li>[Editor] Socrates places his obligation to Apollo, based on a “dubious personal interpretation of the oracle”, above a hypothetical command from the city.</li>
+</ul>
+<h2 id="6-the-gadfly-socrates-as-a-gift-to-the-city-30c-31c">6. The gadfly; Socrates as a gift to the city (30c-31c)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-the-gadfly-socrates-as-a-gift-to-the-city-30c-31c" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] If they kill him they harm themselves more than him: “the law of God” does not allow a better man to be harmed by a worse (30d). Death, exile, loss of rights are not the great evils; doing injustice, as Meletus is doing, is far worse.</li>
+<li>He is really pleading for the jury, to stop them misusing the god’s gift.</li>
+<li><strong>Gadfly image (30e):</strong> Athens is a large, lazy thoroughbred horse; Socrates is the stinging fly the god attached to it, rousing, persuading, reproving. Kill him with a slap and you sleep for the rest of your life.</li>
+<li>Evidence he is sent by the god: he neglected his own affairs and family and never took a fee. His witness is his <strong>poverty</strong> (31c).</li>
+</ul>
+<h2 id="7-the-divine-sign-why-he-stayed-out-of-politics-31c-33a">7. The divine sign; why he stayed out of politics (31c-33a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#7-the-divine-sign-why-he-stayed-out-of-politics-31c-33a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] <strong>The daimonion (31d):</strong> since childhood, a kind of voice that only ever <strong>dissuades</strong>, never urges. It kept him out of public life. Meletus “travestied” it in the indictment.</li>
+<li>Reason: anyone who honestly opposes the majority and prevents injustice in a democracy will not survive; the true champion of justice must keep to private life (31e-32a).</li>
+<li><strong>Two proofs by facts:</strong>
+<ol>
+<li><strong>Under the democracy</strong> (Arginusae, 32b-c): as a member of the presiding committee of the Council he alone opposed trying the ten generals en bloc, which was illegal, despite threats of arrest.</li>
+<li><strong>Under the oligarchy of the Thirty</strong> (32c-d): ordered with four others to arrest Leon of Salamis for execution; the others went, he went home. He paid “zero” attention to death, all his attention to not doing anything unjust or unholy.</li>
+</ol>
+</li>
+<li>[Editor] neither story would have improved his standing with a democratic jury.</li>
+</ul>
+<h2 id="8-not-a-teacher-where-are-the-witnesses-33a-34b">8. Not a teacher; where are the witnesses? (33a-34b)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#8-not-a-teacher-where-are-the-witnesses-33a-34b" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] He has never been anyone’s teacher, never charged fees, speaks to rich and poor alike, and teaches nothing in private that is not open to all. So he is not responsible if one of his listeners turns out bad (33b).</li>
+<li>Young people follow him because they enjoy watching people who think they are wise being examined (33c).</li>
+<li>His mission was commanded by the god in “oracles and dreams” and every other way (33c).</li>
+<li><strong>Argument from absent witnesses:</strong> if he corrupted anyone, they or their fathers and brothers should testify. He names many present (Crito, Critobulus, Aeschines’ father, Adimantus brother of <strong>Plato</strong>, Apollodorus’ brother…) who are all ready to support him. Their relatives, being uncorrupted, have no reason to help except that they know Meletus lies (34a-b).</li>
+</ul>
+<h2 id="9-no-appeals-to-pity-34b-35d">9. No appeals to pity (34b-35d)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#9-no-appeals-to-pity-34b-35d" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] He has three sons but will not parade them in court.</li>
+<li>Three grounds [Editor]:
+<ol>
+<li><strong>Dishonourable</strong>: for a man of his age and reputation, and it shames the city (34e-35b).</li>
+<li><strong>Unjust</strong>: the juror should be convinced by facts and argument; justice is not a favour (35b-c).</li>
+<li><strong>Impious</strong>: the jurors swore an oath to judge justly; asking them to break it would teach contempt for religion and would itself show he did not believe in gods (35c-d).</li>
+</ol>
+</li>
+<li>[Editor] Socrates, on trial for his life, is in effect condemning the standard practice of Athenian courts.</li>
+</ul>
+<h2 id="10-verdict-guilty-the-counter-penalty-35e-38b">10. Verdict: guilty. The counter-penalty (35e-38b)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#10-verdict-guilty-the-counter-penalty-35e-38b" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] Not surprised by the verdict, only by how close it was (36a).</li>
+<li>What does he deserve? He never lived a quiet life chasing money, home, rank, political office. He tried to persuade each person to care for his moral well-being more than for advantages (36c).</li>
+<li>So he proposes <strong>free meals in the Prytaneum</strong>, like Olympic victors: they give the appearance of success, he gives the reality (36d-e).</li>
+<li>He rejects prison and exile: in exile the young would listen to him everywhere and he would be expelled from city to city (37c-e).</li>
+<li><strong>Why can he not “mind his own business”?</strong> (37e-38a):
+<ol>
+<li>It would be disobedience to the god (they will think he is being ironic).</li>
+<li>Discussing goodness daily and examining himself and others is the best thing a man can do: <strong>“life without this sort of examination is not worth living”</strong> (38a). [Slides: “a life without investigation is not worth living”.]</li>
+</ol>
+</li>
+<li>Finally proposes 100 drachmae, then 3000 guaranteed by Plato, Crito, Critobulus and Apollodorus (38b).</li>
+</ul>
+<h2 id="11-verdict-death-address-to-those-who-condemned-him-38c-39d">11. Verdict: death. Address to those who condemned him (38c-39d)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#11-verdict-death-address-to-those-who-condemned-him-38c-39d" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>[Reading] They gain little time: he is old and would die soon anyway, but Athens will be blamed for killing “that wise man”.</li>
+<li>He was condemned not for lack of arguments but for lack of “effrontery”: he refused to weep and flatter (38d-e).</li>
+<li><strong>Death vs wickedness (39a-b):</strong> escaping death is not hard; escaping wickedness is, because it runs faster. He, slow and old, is caught by the slower (death); his quick accusers by the faster (wickedness).</li>
+<li><strong>Prophecy (39c-d):</strong> after his death more critics will come, younger and harsher. You cannot stop criticism by killing critics; the best way is to make yourselves as good as possible.</li>
+</ul>
+<h2 id="12-to-those-who-acquitted-him-is-death-an-evil-39e-42a">12. To those who acquitted him: is death an evil? (39e-42a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#12-to-those-who-acquitted-him-is-death-an-evil-39e-42a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="121-argument-from-the-silence-of-the-sign-40a-c">12.1 Argument from the silence of the sign (40a-c)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#121-argument-from-the-silence-of-the-sign-40a-c" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>[Reading] The divine voice, which used to stop him even in small things, never opposed him that day: not leaving home, not in court, not in his speech. So what is happening is probably good, and we are mistaken to think death an evil.</li>
+</ul>
+<h3 id="122-the-two-option-argument-40c-41c">12.2 The two-option argument (40c-41c)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#122-the-two-option-argument-40c-41c" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>Death is one of two things:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Option</th><th>Description</th><th>Why it would be good</th></tr></thead><tbody><tr><td><strong>Annihilation</strong></td><td>No consciousness, like a dreamless sleep</td><td>Even the Great King of Persia would find few days and nights better than a night of dreamless sleep; all time would be one night: “a marvellous gain” (40d-e)</td></tr><tr><td><strong>Migration of the soul</strong></td><td>Change to another place where all the dead are</td><td>Meet true judges (Minos, Rhadamanthys, Aeacus, Triptolemus), poets (Orpheus, Hesiod, Homer), heroes unjustly condemned (Palamedes, Ajax), and keep examining who is really wise; and there they do not execute you for it (41a-c)</td></tr></tbody></table></div>
+<ul>
+<li>[Slides] quote “I suspect that […] we are quite mistaken in supposing death to be an evil. I have good grounds for thinking this” and refer to the <em>Phaedo</em>, where Plato argues for the immortality of the soul.</li>
+</ul>
+<h3 id="123-final-points-41c-42a">12.3 Final points (41c-42a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#123-final-points-41c-42a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>“Nothing can harm a good man either in life or after death”</strong> and the gods do not neglect him (41d).</li>
+<li>No grudge against his accusers, though they meant to harm him, which is culpable.</li>
+<li>Request: if his sons care more for money than goodness, torment them as he tormented Athens.</li>
+<li>Last line (42a): I go to die, you to live; which is better is known only to God.</li>
+</ul>
+<hr/>
+<h2 id="13-debate-prep-arguments-for-and-against">13. Debate prep: arguments for and against<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#13-debate-prep-arguments-for-and-against" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>All evaluations below are [Analysis] unless marked.</p>
+<h3 id="a-socratic-ignorance--human-wisdom-21d-23a-b-29a-b">A. Socratic ignorance / human wisdom (21d, 23a-b, 29a-b)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#a-socratic-ignorance--human-wisdom-21d-23a-b-29a-b" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> It is a modest, defensible standard: not omniscience but not overclaiming. It explains why the experts failed: competence in one field (craft, poetry, politics) breeds unwarranted confidence elsewhere. It is the root of critical thinking and of the slides’ project of “drawing the limits of knowledge”.</li>
+<li><strong>Against / tensions:</strong>
+<ul>
+<li>Is “knowing that one does not know” itself a piece of knowledge? If so, there is a self-reference problem.</li>
+<li>Socrates does claim knowledge: that wrongdoing and disobeying a superior is bad (29b), that a good man cannot be harmed (41d), that the unexamined life is not worth living (38a). Is he consistent? Possible reply: these are moral convictions tested by repeated examination, not claims of expert “more than human” wisdom.</li>
+<li>He relies on the oracle and the god’s truthfulness (“he cannot be telling a lie”, 21b): an untested premise in an otherwise questioning method. [Editor] calls his interpretation of the oracle “dubious”.</li>
+</ul>
+</li>
+</ul>
+<h3 id="b-the-horseexpert-argument-25a-b">B. The horse/expert argument (25a-b)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#b-the-horseexpert-argument-25a-b" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> Plausible for skills: improvement requires expertise, which is rare.</li>
+<li><strong>Against:</strong> Is moral education like horse training? A democrat could argue virtue is learned from the whole community (laws, customs, citizens), so Meletus’ answer is not absurd. And if improvement needs an expert, who is the expert? Socrates denies having this knowledge himself (20c). The argument shows Meletus did not think about it more than it proves Socrates innocent.</li>
+</ul>
+<h3 id="c-intentional-vs-unintentional-corruption-25c-26a">C. Intentional vs unintentional corruption (25c-26a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#c-intentional-vs-unintentional-corruption-25c-26a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> Elegant dilemma; rests on the idea that nobody knowingly chooses harm for themselves.</li>
+<li><strong>Against:</strong> People do knowingly accept risks for other gains (weakness of will, short-term benefit, revenge). Also a third option: reckless or negligent harm, which may deserve punishment even if not intended. And even unintentional harm can be judged by courts in practice; his claim that courts are only for intentional wrongdoing is a normative claim, not a fact about Athenian law.</li>
+</ul>
+<h3 id="d-the-daimonia-implies-gods-argument-26b-28a">D. The “daimonia implies gods” argument (26b-28a)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#d-the-daimonia-implies-gods-argument-26b-28a" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> It validly exposes Meletus’ contradiction once he commits to “no gods at all”.</li>
+<li><strong>Against:</strong> It only works because Meletus overstated his charge. It does not show Socrates believes in <strong>the gods of the city</strong>, which was the actual charge. [Editor] “suspicious-sounding”. Good exam point: refuting the accuser is not the same as proving innocence.</li>
+</ul>
+<h3 id="e-fear-of-death-is-false-wisdom-29a-b">E. Fear of death is false wisdom (29a-b)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e-fear-of-death-is-false-wisdom-29a-b" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> Consistent with his epistemology: we lack knowledge of what death is; fearing it presupposes knowing it is bad.</li>
+<li><strong>Against:</strong> We may not know what death <em>is</em>, but we know it ends the goods of this life (relationships, projects), which could be a reason for regret without claiming knowledge of the beyond. Also, later (40c-41c) he gives arguments that death is good, which seems to claim the opposite knowledge; though he words it as hope and suspicion (“I suspect”, “much reason to hope”).</li>
+</ul>
+<h3 id="f-the-two-option-argument-about-death-40c-41c">F. The two-option argument about death (40c-41c)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#f-the-two-option-argument-about-death-40c-41c" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> If both options are good, death is not to be feared, whichever is true.</li>
+<li><strong>Against:</strong>
+<ul>
+<li><strong>False dichotomy?</strong> He omits a third possibility: survival in a bad state (punishment, suffering).</li>
+<li>On option 1: a dreamless sleep is “good” only in comparison with a waking experience; if there is no subject left, is there anyone for whom it is a gain?</li>
+<li>Option 2 depends on “what we are told” (traditional stories), not argument. Compare the slides’ division: here philosophy hands over to religion/myth.</li>
+</ul>
+</li>
+</ul>
+<h3 id="g-obedience-to-god-over-the-city-29d-and-the-two-political-episodes-32b-d">G. Obedience to god over the city (29d) and the two political episodes (32b-d)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#g-obedience-to-god-over-the-city-29d-and-the-two-political-episodes-32b-d" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> Morality and conscience can override the commands of authority; he applies this consistently against both democracy (Arginusae) and oligarchy (Leon of Salamis). This is an early model of principled resistance.</li>
+<li><strong>Against:</strong> His authority is a private interpretation of an oracle plus an inner voice that nobody else can check. If every citizen claimed this, could law function? [Slides] mention that in the <em>Crito</em> Socrates refuses to escape from prison, which seems to show respect for the laws; the tension between the <em>Apology</em> and the <em>Crito</em> is a standard discussion point (check what your lecturer said about it).</li>
+</ul>
+<h3 id="h-a-good-man-cannot-be-harmed-30c-d-41d">H. “A good man cannot be harmed” (30c-d, 41d)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#h-a-good-man-cannot-be-harmed-30c-d-41d" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> If true harm is harm to the soul (becoming unjust), then only the wrongdoer harms himself; death, exile, loss of rights do not touch what matters.</li>
+<li><strong>Against:</strong> Seems to deny obvious harms (pain, death, loss of family). Depends on his view of the soul as the most important part of a person, which links to Part I of the course (is there a soul?).</li>
+</ul>
+<h3 id="i-refusal-to-appeal-to-pity-34b-35d">I. Refusal to appeal to pity (34b-35d)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#i-refusal-to-appeal-to-pity-34b-35d" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>For:</strong> Justice should be decided by evidence and argument, not emotion; begging asks jurors to break their oath.</li>
+<li><strong>Against:</strong> Emotion and relationships can be relevant to justice (mercy, circumstances). His stance cost him his life and may be read as pride; the jury seems to have read it that way (larger majority for death after the free-meals proposal).</li>
+</ul>
+<hr/>
+<h2 id="14-how-the-reading-answers-the-course-questions-connections">14. How the reading answers the course questions (connections)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#14-how-the-reading-answers-the-course-questions-connections" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Course question ([Slides] program)</th><th>What the <em>Apology</em> says</th></tr></thead><tbody><tr><td>Meaning/purpose of life (Part II)</td><td>The examined life: “life without this sort of examination is not worth living” (38a). [Slides]: humans by nature can reflect on the meaning of their destiny.</td></tr><tr><td>What a human being is; soul (Part I)</td><td>The soul and its perfection matter more than body or wealth (29e-30b); death may be a migration of the soul (40c); developed in the <em>Phaedo</em>.</td></tr><tr><td>Free will (Part III)</td><td>Socrates freely chooses truth over survival: speaks knowing it may cost his life; refuses exile and silence; [Slides] later refuses to escape (<em>Crito</em>).</td></tr><tr><td>Rationality (Part III)</td><td>Wisdom = knowing the limits of one’s knowledge (21d). Argument over rhetoric and emotion (17a-18a, 35b-c).</td></tr><tr><td>Limits of science, philosophy, religion</td><td>Socrates combines rational examination with religious elements (oracle, daimonion, myths of the afterlife). He rejects natural philosophy as his concern (19c) and admits the limits of reason on death (29a-b), then turns to hope and tradition (40c-41c).</td></tr></tbody></table></div>
+<h3 id="key-quotes-to-memorize-short">Key quotes to memorize (short)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#key-quotes-to-memorize-short" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>“I do not think that I know what I do not know.” (21d)</li>
+<li>“To be afraid of death is only another form of thinking that one is wise when one is not.” (29a)</li>
+<li>“I owe a greater obedience to God than to you.” (29d)</li>
+<li>“Life without this sort of examination is not worth living.” (38a)</li>
+<li>“Nothing can harm a good man either in life or after death.” (41d)</li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-2" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#plato-the-apology-of-socrates-reading-for-ch1" data-for="plato-the-apology-of-socrates-reading-for-ch1">Plato, The Apology of Socrates (reading for Ch.1)</a></li><li class="depth-1"><a href="#0-what-the-text-is" data-for="0-what-the-text-is">0. What the text is</a></li><li class="depth-1"><a href="#1-introduction-truth-vs-rhetoric-17a-18a" data-for="1-introduction-truth-vs-rhetoric-17a-18a">1. Introduction: truth vs rhetoric (17a-18a)</a></li><li class="depth-1"><a href="#2-the-old-accusers-and-the-rumours-18a-20c" data-for="2-the-old-accusers-and-the-rumours-18a-20c">2. The “old accusers” and the rumours (18a-20c)</a></li><li class="depth-1"><a href="#3-the-delphic-oracle-and-human-wisdom-20c-23c---the-core-of-the-text" data-for="3-the-delphic-oracle-and-human-wisdom-20c-23c---the-core-of-the-text">3. The Delphic oracle and “human wisdom” (20c-23c) - the core of the text</a></li><li class="depth-2"><a href="#31-the-oracle" data-for="31-the-oracle">3.1 The oracle</a></li><li class="depth-2"><a href="#32-the-investigation-three-groups" data-for="32-the-investigation-three-groups">3.2 The investigation (three groups)</a></li><li class="depth-2"><a href="#33-interpretation-of-the-oracle-23a-b" data-for="33-interpretation-of-the-oracle-23a-b">3.3 Interpretation of the oracle (23a-b)</a></li><li class="depth-2"><a href="#34-socratic-ignorance-the-key-formula" data-for="34-socratic-ignorance-the-key-formula">3.4 Socratic ignorance: the key formula</a></li><li class="depth-2"><a href="#35-consequences-23c-24b" data-for="35-consequences-23c-24b">3.5 Consequences (23c-24b)</a></li><li class="depth-1"><a href="#4-cross-examination-of-meletus-24b-28a" data-for="4-cross-examination-of-meletus-24b-28a">4. Cross-examination of Meletus (24b-28a)</a></li><li class="depth-2"><a href="#41-argument-1-who-improves-the-young-24c-25c" data-for="41-argument-1-who-improves-the-young-24c-25c">4.1 Argument 1: who improves the young? (24c-25c)</a></li><li class="depth-2"><a href="#42-argument-2-intentional-or-unintentional-corruption-25c-26a" data-for="42-argument-2-intentional-or-unintentional-corruption-25c-26a">4.2 Argument 2: intentional or unintentional corruption? (25c-26a)</a></li><li class="depth-2"><a href="#43-argument-3-the-atheism-charge-contradicts-itself-26b-28a" data-for="43-argument-3-the-atheism-charge-contradicts-itself-26b-28a">4.3 Argument 3: the atheism charge contradicts itself (26b-28a)</a></li><li class="depth-1"><a href="#5-the-soldier-at-his-post-fear-of-death-28a-30c" data-for="5-the-soldier-at-his-post-fear-of-death-28a-30c">5. The soldier at his post; fear of death (28a-30c)</a></li><li class="depth-1"><a href="#6-the-gadfly-socrates-as-a-gift-to-the-city-30c-31c" data-for="6-the-gadfly-socrates-as-a-gift-to-the-city-30c-31c">6. The gadfly; Socrates as a gift to the city (30c-31c)</a></li><li class="depth-1"><a href="#7-the-divine-sign-why-he-stayed-out-of-politics-31c-33a" data-for="7-the-divine-sign-why-he-stayed-out-of-politics-31c-33a">7. The divine sign; why he stayed out of politics (31c-33a)</a></li><li class="depth-1"><a href="#8-not-a-teacher-where-are-the-witnesses-33a-34b" data-for="8-not-a-teacher-where-are-the-witnesses-33a-34b">8. Not a teacher; where are the witnesses? (33a-34b)</a></li><li class="depth-1"><a href="#9-no-appeals-to-pity-34b-35d" data-for="9-no-appeals-to-pity-34b-35d">9. No appeals to pity (34b-35d)</a></li><li class="depth-1"><a href="#10-verdict-guilty-the-counter-penalty-35e-38b" data-for="10-verdict-guilty-the-counter-penalty-35e-38b">10. Verdict: guilty. The counter-penalty (35e-38b)</a></li><li class="depth-1"><a href="#11-verdict-death-address-to-those-who-condemned-him-38c-39d" data-for="11-verdict-death-address-to-those-who-condemned-him-38c-39d">11. Verdict: death. Address to those who condemned him (38c-39d)</a></li><li class="depth-1"><a href="#12-to-those-who-acquitted-him-is-death-an-evil-39e-42a" data-for="12-to-those-who-acquitted-him-is-death-an-evil-39e-42a">12. To those who acquitted him: is death an evil? (39e-42a)</a></li><li class="depth-2"><a href="#121-argument-from-the-silence-of-the-sign-40a-c" data-for="121-argument-from-the-silence-of-the-sign-40a-c">12.1 Argument from the silence of the sign (40a-c)</a></li><li class="depth-2"><a href="#122-the-two-option-argument-40c-41c" data-for="122-the-two-option-argument-40c-41c">12.2 The two-option argument (40c-41c)</a></li><li class="depth-2"><a href="#123-final-points-41c-42a" data-for="123-final-points-41c-42a">12.3 Final points (41c-42a)</a></li><li class="depth-1"><a href="#13-debate-prep-arguments-for-and-against" data-for="13-debate-prep-arguments-for-and-against">13. Debate prep: arguments for and against</a></li><li class="depth-2"><a href="#a-socratic-ignorance--human-wisdom-21d-23a-b-29a-b" data-for="a-socratic-ignorance--human-wisdom-21d-23a-b-29a-b">A. Socratic ignorance / human wisdom (21d, 23a-b, 29a-b)</a></li><li class="depth-2"><a href="#b-the-horseexpert-argument-25a-b" data-for="b-the-horseexpert-argument-25a-b">B. The horse/expert argument (25a-b)</a></li><li class="depth-2"><a href="#c-intentional-vs-unintentional-corruption-25c-26a" data-for="c-intentional-vs-unintentional-corruption-25c-26a">C. Intentional vs unintentional corruption (25c-26a)</a></li><li class="depth-2"><a href="#d-the-daimonia-implies-gods-argument-26b-28a" data-for="d-the-daimonia-implies-gods-argument-26b-28a">D. The “daimonia implies gods” argument (26b-28a)</a></li><li class="depth-2"><a href="#e-fear-of-death-is-false-wisdom-29a-b" data-for="e-fear-of-death-is-false-wisdom-29a-b">E. Fear of death is false wisdom (29a-b)</a></li><li class="depth-2"><a href="#f-the-two-option-argument-about-death-40c-41c" data-for="f-the-two-option-argument-about-death-40c-41c">F. The two-option argument about death (40c-41c)</a></li><li class="depth-2"><a href="#g-obedience-to-god-over-the-city-29d-and-the-two-political-episodes-32b-d" data-for="g-obedience-to-god-over-the-city-29d-and-the-two-political-episodes-32b-d">G. Obedience to god over the city (29d) and the two political episodes (32b-d)</a></li><li class="depth-2"><a href="#h-a-good-man-cannot-be-harmed-30c-d-41d" data-for="h-a-good-man-cannot-be-harmed-30c-d-41d">H. “A good man cannot be harmed” (30c-d, 41d)</a></li><li class="depth-2"><a href="#i-refusal-to-appeal-to-pity-34b-35d" data-for="i-refusal-to-appeal-to-pity-34b-35d">I. Refusal to appeal to pity (34b-35d)</a></li><li class="depth-1"><a href="#14-how-the-reading-answers-the-course-questions-connections" data-for="14-how-the-reading-answers-the-course-questions-connections">14. How the reading answers the course questions (connections)</a></li><li class="depth-2"><a href="#key-quotes-to-memorize-short" data-for="key-quotes-to-memorize-short">Key quotes to memorize (short)</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../../../postscript.js" type="module" data-persist="true"></script></html>
