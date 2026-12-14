@@ -1,5 +1,8 @@
 ---
-tags: [unav, anthropology, index]
+tags:
+  - anthropology
+  - unav
+  - medicine
 course: Anthropology
 ---
 
