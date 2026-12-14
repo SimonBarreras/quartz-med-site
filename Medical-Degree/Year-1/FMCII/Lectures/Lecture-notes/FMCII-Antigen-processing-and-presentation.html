@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><script>(function(){try{var p=window.location.pathname;if(p.indexOf('password-gate')===-1&&sessionStorage.getItem('med_auth')!=='1'){window.location.replace('/quartz-med-site/static/password-gate.html');}}catch(e){}})();</script><title>FMCII Antigen processing and presentation | Medicine Notes</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Medicine Notes"/><meta property="og:title" content="FMCII Antigen processing and presentation | Medicine Notes"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="FMCII Antigen processing and presentation | Medicine Notes"/><meta name="twitter:description" content="FMCII Antigen processing and presentation This note covers both of Fernando Pastor’s classes on the block."/><meta property="og:description" content="FMCII Antigen processing and presentation This note covers both of Fernando Pastor’s classes on the block."/><meta property="og:image:alt" content="FMCII Antigen processing and presentation This note covers both of Fernando Pastor’s classes on the block."/><meta property="og:image" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta property="og:image:url" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta name="twitter:image" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="simonbarreras.github.io/quartz-med-site"/><meta property="og:url" content="https://simonbarreras.github.io/quartz-med-site/Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Antigen-processing-and-presentation"/><meta property="twitter:url" content="https://simonbarreras.github.io/quartz-med-site/Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Antigen-processing-and-presentation"/><link rel="icon" href="../../../../../static/icon.png"/><meta name="description" content="FMCII Antigen processing and presentation This note covers both of Fernando Pastor’s classes on the block."/><meta name="generator" content="Quartz"/><link href="../../../../../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvcXVhcnR6LW1lZC1zaXRlL3F1YXJ0ei1tZWQtc2l0ZS9xdWFydHovY29tcG9uZW50cy9zdHlsZXMiLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../../../../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../../../../../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://simonbarreras.github.io/quartz-med-site/index.xml"/></head><body data-slug="Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Antigen-processing-and-presentation"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../../../../..">Medicine Notes</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-105"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-105" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../../../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/">Medical Degree</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/Year-1/">Year 1</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/Year-1/FMCII/">FMCII</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/">Lectures</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/">Lecture notes</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>FMCII Antigen processing and presentation</a></div></nav><h1 class="article-title">FMCII Antigen processing and presentation</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-14T00:00:00.000Z">Dec 14, 2026</time><span>40 min read</span></p><ul class="tags"><li><a href="../../../../../tags/unav" class="internal tag-link">unav</a></li><li><a href="../../../../../tags/medicine" class="internal tag-link">medicine</a></li><li><a href="../../../../../tags/fmcii" class="internal tag-link">fmcii</a></li><li><a href="../../../../../tags/immunology" class="internal tag-link">immunology</a></li><li><a href="../../../../../tags/antigen-presentation" class="internal tag-link">antigen-presentation</a></li><li><a href="../../../../../tags/antigen-presenting-cells" class="internal tag-link">antigen-presenting-cells</a></li><li><a href="../../../../../tags/mhc" class="internal tag-link">mhc</a></li><li><a href="../../../../../tags/hla" class="internal tag-link">hla</a></li><li><a href="../../../../../tags/lecture-notes" class="internal tag-link">lecture-notes</a></li></ul></div></div><article class="popover-hint"><h1 id="fmcii-antigen-processing-and-presentation">FMCII Antigen processing and presentation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fmcii-antigen-processing-and-presentation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p><strong>This note covers both of Fernando Pastor’s classes on the block.</strong> <strong>Part 1, sections 1 to 8, is the first class: the antigen-presenting cells themselves.</strong> <strong>Part 2, sections 9 to 20, is the second class: the processing pathways and the MHC/HLA gene complex.</strong></p>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../../../../../Universidad-de-Navarra/Medical-Degree/Year-1/Transcripts/FMCII/MHC.txt" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/Transcripts/FMCII/MHC.txt">MHC</a> (automatic transcription, errors corrected). <strong>Despite its file name this is the antigen-presenting cells class, not the MHC one.</strong> The whole class, from his self-introduction to “next class, next Monday, we continue”. <strong>Slides 1 to 17</strong>, plus <strong>the first ten minutes of the presentation pathways</strong> in the last stretch (section 8 below).</li>
+<li><a href="../../../../../Universidad-de-Navarra/Medical-Degree/Year-1/Transcripts/FMCII/antigen-presentation.txt" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/Transcripts/FMCII/antigen-presentation.txt">antigen presentation</a> (automatic transcription, errors corrected). <strong>The following week’s class</strong>, which opens “last week we were talking about antigen-presenting cells”. <strong>Slides 18 to 37</strong>, then a second deck.</li>
+<li><strong>Gaps:</strong> none within either recording. <strong>The two classes join cleanly:</strong> the first stops at the class I versus class II rule, the second opens by restating it.</li>
+<li><strong>A second slide deck was used in the second class.</strong> From “so now we’re going to move to the second part of the lecture” onwards (sections 18 to 20 below) the slides are <strong>not</strong> in the Antigen processing and presentation PDF, which ends at the cross-presentation summary, but in a separate deck, <em>Major histocompatibility complex (MHC)</em>, which <strong>is in the vault</strong> (added 14 December 2026). <strong>“[M n]” below is a slide of that deck.</strong> <strong>He stopped partway through it</strong>, at the HLA typing nomenclature, so <strong>slides M 26 to M 29 were not reached</strong> (see the exam flags).</li>
+<li><strong>Neither class is dated in the recording.</strong> The second class said <strong>the next class is tomorrow</strong>, with transplants and a test.</li>
+<li><strong>Two slips corrected silently:</strong> in the first class he said <strong>“as difference to T cells, T cells recognize the whole structure of the protein”</strong>, where the first of the two is <strong>B cells</strong>, which is what the rest of the sentence and <strong>[S 19]</strong> require; and he said the alpha-glucan sits in the outermost layer “of the T cell” where he meant the yeast cell (that belongs to a different course note).</li>
+<li><strong>Transcription errors corrected:</strong> “antigen / antigens” (“antineum”, “anti-unit”, “the anti-use”, “antonyons”, “the angen”, “antients”, “antheons”, “the antium”, “anti-dispy”, “anti-immigration”, “antinib”, “antinents”, “anteneum”, “a specific calcium”, “anti-inflammation” for antigen presentation, “the effect” where he means the antigen), “antigen-presenting cells (APC)” (“antineum processing cells”, “anti-unitian cells”, “the antin-percental cells”, “anti-increcenting cell”, “anti-norexia cells”, “the antidepressant cells”, “the bridge cells”, “anti-impresenting cells”, “the anti-represented salt”, “anti-index”, “ABCs”), “Fernando Pastor” (“Fernando Bastara”), “major histocompatibility complex” (“Meadure’s Compatibility Converse”, “major intercompatibility complex”), “MHC” (“M in C”, “Nmc”, “NNC”, “NAC”, “NDC”, “MNC”, “NITC”, “the MET”, “the EMT”, “the NBT”, “the NMT”, “EMEs”, “MTC”, “NMHT”, “OEC”, “MCT”, “LHC”), “TCR” (“the PCR” in the second file, “the TPR complex”, “CCR” in one pass), “BCR” (“the PCR” and “the VCR” in the first file, where he uses PCR for the B-cell receptor), “fixation / fixative” (“the prefixor”), “formaldehyde” (“formatolyde”), “dendritic cells” (“the intrinsic cells”, “the brain cells”, “the ring cell”, “the nerve cell”, “the great cells”, “the Greek cells”, “the Greek salt”, “the red cells”, “endric cells”, “endory cells”, “debris cells”, “British cells”, “breeding cells”, “brady cells”, “the reeks”, “the nymph cells”, “deep cells”), “cDC1 and cDC2” (“the brain cells type one and type two”, “the PC1 cells”, “DC2s”, “commercial Rixl 1 and 2”, “the DC1s”), “plasmacytoid dendritic cells” (“the plasmosanthoid briggs cells”, “the plasmatic”), “monocyte-derived dendritic cells” (“monoxide-brady cells”, “the brady-blind cells”), “progenitor” (“perjunitor”), “myeloid-derived” (“amelow derived”), “Flt3 ligand” (“F of 3”, “color 3”), “macropinocytosis” (“micropinocytosis”, “macropenocentosis”, “the post-enormous macropenocentosis”), “phagocytosis / phagocytic” (“psychosis”, “phyrocytic”, “phagocytes” where he means phagocytosed, “in God” for engulfed), “phagosome” (“cellopholia”), “reactive oxygen species” (“super reactive species of oxygen”), “oxidative burst” (“oxidative birth”), “cross-presentation / cross-priming” (“cross-pregion”), “class I / class II” (“glass one”, “glycosin”, “plus 1”, “ZG1”, “ZG2”, “Las2”, “C++1”, “class to partner”), “proteasome” (“the proteosome”, “the protosome”, “the product zone”, “the cytosomes”, “protocon”), “immunoproteasome” (“the genium protosome”, “the immune product zone”), “ubiquitin / ubiquitylation” (“ubiketine”, “a molecule that is not as a lukitin”, “the re-eating process”, “a weakening protein that adds weakening”), “misfolded” (“dispolyt”, “disfolded”), “barrel structure” (“this barrow structure”), “subunits” (“the beta-c units”, “alpha-c units”), “cleaving peptides” (“cleaning peptides”), “interferon” (“uterpheron”, “interferon” kept; “type 1 in South Carolina” is garbled), “type I interferon, alpha and beta” (“alpha-bide interferon”), “thymus / thymoproteasome” (“the thymus” kept), “endoplasmic reticulum (ER)” (“the ER-umine”, “the clococcal retinium”, “the endoplasmic” kept), “lumen” (“umine”), “TAP1 and TAP2” (“the top”, “terrodymere”), “heterodimer / tetramer” (“terodymer”), “hydrolysis of ATP” (“the hydroglysis of ATP”), “beta-2 microglobulin” (“the beta 2-bac microgluclein”, “the beta-2 microbluolin”), “chaperones” (“sapylons”, “the characters”), “calnexin / calreticulin / tapasin” (“Daboxene” for the TAP-binding one, settled by [S 25]), “ERp57” (“the ERP57”, “ER57”), “thiol oxidoreductase” (“a tylois or somerase reductase”, “tylo groups” for thiol groups), “ERAP” (“ERAP” kept), “groove” (“the group”, “the pockets”), “peptides” (“bedtides”, “the pectets”, “bedpacks”, “the clipped peptides” for the CLIP peptide), “pre-processed” (“precluded”), “Golgi” (“the coli”, “the goji”, “the gogi”, “the GOMU”), “lysosome” (“the lysosol”), “cathepsins” (“cathebsines”, “decathed series”, “the cartel cells”, “catepsins”), “natural killer cells” (“the natural acetyl cells”, “a natural clear response”, “inkyl cells”), “expressed / displayed on the surface” (“displaced”, “the suppression of” for the expression of), “clathrin-coated pits” (“drafting coated pits”, “these fields”), “invariant chain (Ii)” (“the environment change”, “the environment chain”, “a front membrane protein” for a transmembrane protein), “CLIP” (“this glyph peptide”), “HLA-DM” (“the HLA-VM”, “HLA-DM” kept), “homologous” (“highly volumes”), “lymph node” (“the knee nodes”, “the leaf node”, “the meat node”, “the mid node”, “the link nodes”, “the implant”; “a panacea node” for a danger signal), “paracortex” (“the paracortlex”), “germinal centre” (“the hormonal center”), “medullary sinuses” (“Magulary signs”), “plasma cells” (“plastic cells”, “a plasmatic cell”), “lymph node enlargement” (“the latchments of the lymph nodes”), “polyclonal” (“polyclimic”, “polyconal”), “immature / mature” (“immaterial”, “immaturity”, “in material-end-critic cells”), “costimulation / costimulatory” (“costumontal receptors”, “postimulation”, “prostitutinolactory ligands”, “the secosylolofactivation”, “a cross-timulation”), “4-1BB, CD28, OX40 and CD40” (“O1BB, CD28, and CO240 and so on, CD40”), “CD80 and CD86, that is B7-1 and B7-2” (“B7172”), “CD28 on the T cell” (“Cd48”), “PAMPs and DAMPs” (“a palm or a dam”, “the pumps or the dumps”, “a pun”, “the pattern of Down syndrome”, “these atoms”, “PAPA”, “brown notes”), “pattern-recognition receptors (PRR)” (“the PRRs” kept, “the pathogen recondition receptor”), “TLR7 and TLR9” (“the TRF7 and TRF9”, “the Tf7”, “T-R7, T-L9”), “cytosol” (“the cytosine”), “conformational epitopes” (“the stirring epitopes, the polimian epitopes”), “autophagy / macroautophagy” (“autophagia”, “the person of alfabagia”, “the alpha papilla”), “anergy” (“energy”, “or energy”), “autoimmune reaction” (“an outing reaction”), “priming” (“the primal reactivation”, “the priming” kept), “CD8 T cells” (“the first CDA cells”, “naive CDA cells”, “CDA cell”), “CD4 T cells” (“the CD for the helper”), “erythrocytes” (“the erythro sites”), “isogenic / inbred strain” (“a significant strain of mice”, “an homocyteal strain”, “enterocybin” for the F1 hybrid, “a cyrus strain” for a parental strain), “loci” (“logos”, “the logs”, “locus” kept), “HLA (human leukocyte antigens)” (“human liposide antigens”, “the terminoid human”, “the human entity model”), “H-2” (“as H2”, kept), “alleles” (“antilles”, “some antilles”, “these yields”, “in alleles”), “Mendelian rules” (“Mendelian robes”), “meiosis” (“eunomyosis”, “myiosis”), “haplotype” (“a whole ion”, “the whole group of ions”), “polygeny / polygenic” (“polyunicity”, “the polymunicity”), “polymorphic / polymorphism” (“the polymorphins”, “the hypolymorphins”), “codominant / codominance” (“predominantly expressed”, “podominance”), “allelic exclusion” (“a little exclusion”), “heterozygous” (“a term sinus”), “rejection” (“injections”, “prevention” in one pass), “alloreactive” (“agor-reactive”), “transfusion” (“blood transfusion” kept), “repertoire” (“repertoire” kept), “humoral response” (“the human response”), “MARCH1” (see section 15).</li>
+<li><strong>Transcription errors not settled:</strong> see the [verify] items in sections 3, 5, 6, 7, 10, 12, 16, 17 and 19. <strong>Two names that were open have since been settled by the review article in the slides folder; see section 15.</strong></li>
+</ul>
+<h2 id="resources">Resources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#resources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>Slides: vault <a href="../../../../../Universidad-de-Navarra/Medical-Degree/Year-1/FMCII/Lectures/Lecture-slides/Antigen-processing-and-presentation.pdf" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/FMCII/Lectures/Lecture-slides/Antigen-processing-and-presentation.pdf">Antigen processing and presentation slides</a> (37 pages, one slide per page; “[S n]” below is the page/slide number). <strong>The whole deck was covered across the two classes: slides 1 to 17 in the first, 18 to 37 in the second.</strong> Many slides are diagram-heavy: <strong>see the slides</strong> for the three-panel APC summary [S 2], the recognition figure [S 3], the direct and indirect clearance figure [S 4], the three APCs [S 5], the morphology plate [S 6], the lymph node map [S 7], the APC properties table [S 8], the DC subsets [S 10], the maturation figure [S 11], the APC development tree [S 12], the PAMP/DAMP and receptor figures [S 14, 16], the pathway overview [S 22], the proteasome [S 23], TAP transport [S 24], the chaperone assembly [S 25], the viral-interference map [S 26], the exogenous pathway [S 27-28] and the five-panel side-by-side comparison [S 29-33].</li>
+<li>The second deck: vault <a href="../../../../../Universidad-de-Navarra/Medical-Degree/Year-1/FMCII/Lectures/Lecture-slides/Major-histocompatibility-complex--(MHC).pdf" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/FMCII/Lectures/Lecture-slides/Major-histocompatibility-complex--(MHC).pdf">Major histocompatibility complex (MHC) slides</a> (29 pages, one slide per page; <strong>“[M n]”</strong> below). It covers <strong>sections 18 to 20</strong>. <strong>Note the file name has a double space before the bracket.</strong> Several slides are figures only: <strong>see the slides</strong> for the transplantation experiment [M 5], the TCR/peptide/MHC contact diagram [M 6], the genetic map of the human and mouse locus [M 9, 11], the polymorphic-residue maps [M 15, 16], the HLA-A group list [M 17], the codominance haplotype figures [M 22, 23] and the biological-significance diagram [M 25].</li>
+<li>Study material in the same folder: <a href="../../../../../Universidad-de-Navarra/Medical-Degree/Year-1/FMCII/Lectures/Lecture-slides/MHC_Presentation_Trends_Immunology.pdf" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/FMCII/Lectures/Lecture-slides/MHC_Presentation_Trends_Immunology.pdf">Rock, Reits and Neefjes, “Present Yourself! By MHC Class I and MHC Class II Molecules”</a> (<em>Trends in Immunology</em>, Feature Review, 14 pages). <strong>An illustrated review of both pathways.</strong> Used here only to settle two garbled names, in section 15; <strong>the lecture content is not drawn from it</strong>.</li>
+<li><strong>A video he uploaded</strong> on <strong>MHC structure and the size of the peptides it binds</strong>: he raised it in both classes, four times in all, and expects it to have been watched. <strong>He said the MHC structure itself is “something you are supposed to know by the video”, so he skipped [S 20] and the structural slides of the second deck.</strong></li>
+<li>Lucía (DMC II, previous year; project doc notes/DMCII_notes.txt): <strong>no section matching either class.</strong></li>
+<li>Related notes: <a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-T-cells-general-concepts-and-ontogeny" class="internal alias" data-slug="Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-T-cells-general-concepts-and-ontogeny">FMCII T cells general concepts and ontogeny</a> (the TCR, clonality and thymic selection he refers back to), <a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Molecules-recognized-by-innate-and-adaptive-immunity" class="internal alias" data-slug="Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Molecules-recognized-by-innate-and-adaptive-immunity">FMCII Molecules recognized by innate and adaptive immunity</a> (the PAMPs, DAMPs and pattern-recognition receptors of [S 14-16], which he says were covered there), <a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Overview-of-the-immune-system,-innate-and-adaptive-immunity" class="internal alias" data-slug="Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Overview-of-the-immune-system,-innate-and-adaptive-immunity">FMCII Overview of the immune system, innate and adaptive immunity</a> (the innate versus adaptive comparison he opens with), <a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Immunoglobulins-structure-and-isotypes" class="internal alias" data-slug="Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-Immunoglobulins-structure-and-isotypes">FMCII Immunoglobulins structure and isotypes</a> (the BCR side of the [S 19] comparison), <a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-B-cell-ontogeny" class="internal alias" data-slug="Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-B-cell-ontogeny">FMCII B cell ontogeny</a>.</li>
+</ul>
+<p>Marking: <strong>[Slides]</strong> = from the lecture slides. <strong>[Notes]</strong> = the Rock, Reits and Neefjes review in the slides folder. <strong>[check]</strong> = the lecturer conflicts with a source, or sources conflict (both given). <strong>[verify]</strong> = looks wrong or garbled, and no source settles it.</p>
+<h2 id="exam-flags-from-the-lecturer">Exam flags from the lecturer<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#exam-flags-from-the-lecturer" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>A brief test at the start of the class after the second one</strong>, “just to see how the ideas and the things are, for me to have an idea of how we’re going to do the classes”. <strong>On the classes and lessons so far, this presentation, and the video he uploaded.</strong></li>
+<li><strong>The class after that: transplants</strong>, plus a <strong>practical class related to transplants</strong>.</li>
+<li><strong>The video he uploaded is assumed knowledge.</strong> When nobody could give the peptide length for MHC class I he said: <strong>“that means you haven’t watched the video that I have uploaded.”</strong> He then <strong>skipped the MHC structure slides</strong> on the same grounds.</li>
+<li><strong>The peptide length he quizzed on:</strong> <strong>8 to 12 amino acids</strong> for MHC class I.</li>
+<li><strong>His own offer, made in the first class:</strong> he gives his <strong>email on [S 1]</strong> and invites questions or a meeting at any time, <strong>“not only on the last day before the exam.”</strong></li>
+<li><strong>Things he flagged as exceptions to learn as exceptions:</strong> <strong>cross-presentation by cDC1</strong> (exogenous antigen on class I), and <strong>presentation of endogenous antigen on class II by cells undergoing autophagy</strong>, which he called <strong>“very exceptional, just for you to know that there is an exception for both”</strong>.</li>
+<li><strong>What he called “the most important thing about the MHC”: that it is polygenic and highly polymorphic</strong>, and <strong>the biological reason for both</strong>. <strong>[M 12], [M 21] and [M 29] all repeat the three properties, polygenic, polymorphic and codominant, which is as clear a signal as the deck gives.</strong></li>
+<li><strong>Not covered, and not deferred to a named class: the last four slides of the MHC deck</strong> [M 26-29], on <strong>MHC and disease predisposition</strong>, the <strong>B53 and malaria example</strong>, and the <strong>deck summary</strong>. See the end of section 20.</li>
+<li><strong>Questions he put to the class and answered himself</strong>, which is usually a sign of what he thinks matters: <strong>why B cells do not upregulate MHC on activation when dendritic cells and macrophages do</strong> (section 6); <strong>where immature dendritic cells are found</strong> (section 7); <strong>what TLR7 and TLR9 recognize</strong> (section 8).</li>
+</ul>
+<h1 id="part-1-antigen-presenting-cells">Part 1. Antigen-presenting cells<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#part-1-antigen-presenting-cells" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<h2 id="1-what-an-antigen-presenting-cell-is-for-s-2-4">1. What an antigen-presenting cell is for [S 2-4]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-what-an-antigen-presenting-cell-is-for-s-2-4" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Three characteristics</strong>, which he gave as the definition and which [S 2] renders as three panels:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>[S 2]</th><th></th></tr></thead><tbody><tr><td><strong>Capture protein</strong></td><td><strong>Uptake supplies material for processing.</strong> His version: the APC <strong>takes up all kinds of protein surrounding the cell</strong>, by <strong>phagocytosis and macropinocytosis</strong></td></tr><tr><td><strong>Sense danger</strong></td><td><strong>Innate receptors detect microbial or damage signals</strong></td></tr><tr><td><strong>Display peptide</strong></td><td><strong>A T cell can recognize a peptide bound to MHC.</strong> The protein is <strong>processed into small peptides</strong> and <strong>displayed on the surface on MHC class I or class II</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>APC functions</strong> [S 4]: <strong>antigen capture, processing and presentation to T cells</strong>; <strong>pathogen, microbial or danger sensing leading to costimulation</strong>; <strong>activation of other cell populations belonging to innate or adaptive immunity</strong>. <strong>Pathogen clearance follows, directly or indirectly</strong> [S 4].</li>
+<li><strong>The recognition difference, which he made the starting point:</strong> <strong>B cells recognize the whole structure of the protein, its conformational epitopes; T cells can recognize only fragments of it, peptides, presented on this scaffold.</strong></li>
+<li><strong>Where APCs sit:</strong> <strong>in between the innate and the adaptive immune response.</strong> He had the class produce the contrast first:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>Innate</strong></td><td><strong>The earliest response.</strong> <strong>Recognizes patterns highly conserved in pathogens.</strong> <strong>Very quick</strong>, and <strong>controls the response in its early stages.</strong> Cells: <strong>granulocytes, natural killer cells, macrophages</strong></td></tr><tr><td><strong>Adaptive</strong></td><td><strong>Much more specific and highly efficient.</strong> <strong>The response that ends up eliminating the pathogen.</strong> Cells: <strong>lymphocytes, B cells and T cells</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>Why presentation is needed at all:</strong> <strong>T cells recognize antigens on other cells</strong> [S 3], giving <strong>defence against intracellular pathogens</strong> and <strong>activation of other cell populations</strong> [S 3].</li>
+<li><strong>Clonality, which he used to explain the scale of the problem:</strong> <strong>each T cell displays a unique TCR</strong>, produced by <strong>rearrangement of the variable region</strong>, so <strong>only very few T cells can recognize any given antigen.</strong> Those few, once activated, <strong>are licensed to carry out their function</strong>.</li>
+</ul>
+<h2 id="2-the-three-antigen-presenting-cells-s-5-8">2. The three antigen-presenting cells [S 5, 8]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-the-three-antigen-presenting-cells-s-5-8" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th><strong>Dendritic cell</strong></th><th><strong>Macrophage</strong></th><th><strong>B lymphocyte</strong></th></tr></thead><tbody><tr><td><strong>What it does</strong> [S 5]</td><td><strong>Captures tissue antigens and primes naive T cells</strong></td><td><strong>Engulfs microbes and receives help from effector CD4+ T cells</strong></td><td><strong>Captures a specific antigen through its B-cell receptor and receives T-cell help</strong></td></tr><tr><td><strong>Uptake capacity</strong></td><td><strong>Less efficient at phagocytosis of large particles.</strong> <strong>Better at taking up small proteins by macropinocytosis.</strong> <strong>Can engulf small viruses or pieces of bacteria, but not a whole bacterium</strong></td><td><strong>The highest.</strong> <strong>Can engulf whole cells, dead cells and tumour cells</strong>, and a <strong>whole bacterium</strong>, into a <strong>phagosome</strong> that then <strong>fuses with lysosomal proteins which degrade it</strong></td><td><strong>The least phagocytic.</strong> <strong>Takes up only what engages the BCR</strong>, which is then <strong>processed and loaded onto MHC class II</strong></td></tr><tr><td><strong>MHC expression on activation</strong></td><td><strong>Low when immature, high class I and class II when mature</strong></td><td><strong>Increases a great deal on activation</strong></td><td><strong>Little change</strong></td></tr><tr><td><strong>Its role in the response</strong> [S 8]</td><td><strong>Naive cytotoxic T cell activation and differentiation into effector T cells</strong></td><td><strong>Effector T cell activation, giving macrophage activation and cellular immunity</strong></td><td><strong>Effector T cell activation, giving B cell activation and humoral immunity</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>The macrophage’s primary job is not presentation.</strong> It is <strong>to eliminate and destroy</strong>: it <strong>engulfs</strong>, then <strong>runs a programme of cytotoxic lysis by releasing reactive oxygen species and proteins</strong> that <strong>destroy what has been phagocytosed</strong>. <strong>The fragments of the degraded bacterium are then presented, on MHC class II, to CD4 helper T cells.</strong></li>
+<li><strong>The signalling runs both ways.</strong> When the CD4 T cell engages the macrophage, <strong>the T cell is activated</strong>, and <strong>if that T cell has already been activated it signals back to the macrophage to become fully activated</strong>, launching <strong>the cytokine and oxidative burst response</strong> that clears the pathogen. <strong>“Both signals activate.”</strong></li>
+<li><strong>The B cell’s case is the same shape:</strong> it presents the antigen it took up through its BCR, and <strong>the signal it receives from the CD4 T cell is what lets its clone expand and differentiate into antibody-secreting plasma cells.</strong></li>
+<li><strong>The dendritic cell is the only one that can initiate a response</strong>, which is why it is called <strong>the professional antigen-presenting cell</strong>: it <strong>activates both CD8 and CD4 T cells</strong>, and <strong>in a normal immune response it is the first to act</strong>, with the activated CD4 T cells then going on to help the B cells and macrophages.</li>
+<li><strong>Costimulation, introduced here:</strong> <strong>the TCR signal alone is not enough for a T cell to be activated</strong>; it <strong>requires secondary signals mediated by costimulation</strong>. The receptors he named: <strong>4-1BB, CD28, OX40 and CD40</strong>.</li>
+</ul>
+<h2 id="3-morphology-s-6">3. Morphology [S 6]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-morphology-s-6" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>B cell</strong></td><td><strong>Small, about 10 micrometres in diameter</strong>, <strong>mostly nucleus</strong> on electron microscopy</td></tr><tr><td><strong>Macrophage</strong></td><td><strong>One of the largest cells in the body</strong>, with <strong>a large cytosol full of vesicles carrying lysosomal proteins ready to be released</strong> once the phagosome is engaged</td></tr><tr><td><strong>Dendritic cell</strong></td><td><strong>A condensed nucleus</strong> and <strong>many protrusions</strong>, giving <strong>a higher area of interaction</strong> with other cells</td></tr></tbody></table></div>
+<ul>
+<li><strong>[verify]</strong> he distinguished T from B cells on the plate in a sentence that does not survive the transcription.</li>
+</ul>
+<h2 id="4-apcs-occupy-different-sites-in-a-lymph-node-s-7">4. APCs occupy different sites in a lymph node [S 7]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-apcs-occupy-different-sites-in-a-lymph-node-s-7" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>“Adapted to present different types of pathogen or products of pathogens”</strong> [S 7].</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Site [S 7]</th><th>Cell and function</th></tr></thead><tbody><tr><td><strong>Subcapsular and medullary sinuses</strong></td><td><strong>Macrophages intercept lymph-borne material.</strong> His addition: they <strong>filter the lymph entering the node</strong> and <strong>eliminate bacteria that are disseminating through the lymphatic vessels</strong>, which matters because <strong>pathogens routinely use the lymphatics to spread</strong></td></tr><tr><td><strong>Cortical follicles</strong></td><td><strong>B cells encounter native antigen here.</strong> His addition: these are the <strong>germinal centres, primary or secondary</strong>, where B cells <strong>proliferate after interacting with antigen</strong> and <strong>differentiate into plasma cells</strong>, which then <strong>leave, typically for the bone marrow, and secrete antibody</strong></td></tr><tr><td><strong>Paracortex</strong></td><td><strong>Dendritic cells meet naive T cells in the T-cell zone.</strong> His addition: this is where the <strong>polyclonal T cells</strong> sit until <strong>one engages the specific antigen</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>His account of the encounter:</strong> a dendritic cell <strong>captures antigen in the periphery, in the skin or a mucosa</strong>, <strong>gets activated</strong>, and <strong>migrates to the lymph node through the lymphatic vessels</strong>. There it <strong>interacts with many T cells in turn</strong> until it <strong>engages the one that binds with high affinity</strong>, at which point <strong>the interaction is fixed</strong> and <strong>that clone starts proliferating</strong>.</li>
+<li><strong>Why lymph nodes swell during an infection:</strong> <strong>a high concentration of proliferating T cells</strong> in that specific area.</li>
+</ul>
+<h2 id="5-dendritic-cells-as-professional-apcs-s-9">5. Dendritic cells as professional APCs [S 9]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-dendritic-cells-as-professional-apcs-s-9" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>The three defining features</strong> [S 9]: <strong>localized at pathogen entry sites</strong>; <strong>express pathogen receptors</strong>; <strong>migrate to the T cell areas of lymphoid organs</strong>.</li>
+<li><strong>The specialized molecules they express to do this</strong> [S 9]: <strong>antigen capture molecules (receptors)</strong>; <strong>MHC</strong>; <strong>adhesion molecules</strong>; <strong>costimulatory molecules</strong>; <strong>cytokines, which determine the cytokine profile of the T cells</strong>; <strong>chemokines</strong>; <strong>chemokine receptors, for migration to the lymphoid organs</strong>.</li>
+<li><strong>[verify]</strong> the exchange in which he asked the class where immature dendritic cells are found is heavily degraded, but <strong>his answer is clear: immature dendritic cells are always in the peripheral tissues</strong>, not in the lymph node.</li>
+</ul>
+<h2 id="6-maturation-and-migration-s-11">6. Maturation and migration [S 11]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-maturation-and-migration-s-11" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Stage [S 11]</th><th></th></tr></thead><tbody><tr><td><strong>Peripheral tissue</strong></td><td><strong>A DC captures antigen.</strong> <strong>Innate and inflammatory signals promote maturation</strong></td></tr><tr><td><strong>Migration</strong></td><td><strong>CCR7-guided.</strong> His addition: the ligands are <strong>CCL19 and CCL21</strong>, which are <strong>highly produced in the T-cell zone</strong></td></tr><tr><td><strong>Draining lymph node</strong></td><td><strong>The mature DC displays peptide-MHC and increases CD80/CD86 costimulation</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>What the immature DC does, and why:</strong> it is <strong>inactive, has not sensed a threat</strong>, and <strong>constantly takes up whatever surrounds it</strong>, which <strong>most of the time is self protein</strong>. <strong>The immune system has to know that is not a threat and must not respond to it.</strong></li>
+<li><strong>What changes on maturation:</strong> the <strong>PAMP or DAMP signal</strong>, his examples being <strong>LPS</strong> or <strong>single- or double-stranded nucleic acid</strong>, tells the cell <strong>this is a potential threat</strong>. The cell then <strong>upregulates MHC class I and class II</strong>, <strong>upregulates costimulatory molecules, cytokines and adhesion molecules</strong>, <strong>upregulates CCR7 and migrates</strong>, and <strong>stops its phagocytic activity</strong>, so that <strong>what it displays in the node is what it took up in the periphery</strong>.</li>
+<li><strong>Morphology changes too:</strong> the immature DC has <strong>fewer protrusions</strong>; on activation it <strong>enlarges and increases its area of interaction</strong>, which it needs <strong>because it must interact with many different T cells</strong> in turn.</li>
+<li><strong>CD80 and CD86, that is B7-1 and B7-2, interact with CD28 on the T cell.</strong> <strong>Expression is low on the immature cell and increases on maturation.</strong> <strong>[verify]</strong> the transcription of this sentence garbles both molecule names.</li>
+<li><strong>The brake:</strong> <strong>IL-10, an immunosuppressive cytokine, blocks these maturation changes.</strong> His framing: <strong>the immune system always has checkpoints limiting full activation, so it is a balance between activation and suppression.</strong></li>
+</ul>
+<h3 id="why-b-cells-do-not-upregulate-mhc">Why B cells do not upregulate MHC<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#why-b-cells-do-not-upregulate-mhc" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>He asked the class and answered it himself. <strong>Because BCR uptake is entirely specific</strong>, so <strong>everything a B cell displays comes from the antigen its receptor bound</strong>. <strong>For a dendritic cell or a macrophage, uptake is not specific</strong>: they take up <strong>self protein from their surroundings along with anything else</strong>, so <strong>if they expressed high MHC and costimulation before sensing a pathogen, they could prime T cells against self and start an autoimmune reaction.</strong> <strong>The same logic applies to the costimulatory molecules</strong>, which are <strong>delivered only once PAMPs or DAMPs have been recognized</strong>. <strong>An immature peripheral DC therefore expresses neither costimulation nor high MHC.</strong></p>
+<h2 id="7-dendritic-cell-subsets-and-apc-development-s-10-12">7. Dendritic cell subsets and APC development [S 10, 12]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#7-dendritic-cell-subsets-and-apc-development-s-10-12" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Subset [S 10]</th><th></th></tr></thead><tbody><tr><td><strong>cDC1</strong></td><td><strong>Particularly effective at cross-presenting cell-associated antigen to CD8+ T cells</strong></td></tr><tr><td><strong>cDC2</strong></td><td><strong>Often prime CD4+ T cells and guide helper differentiation</strong></td></tr><tr><td><strong>Plasmacytoid DC</strong></td><td><strong>Can release large amounts of type I interferon after appropriate stimulation</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>Cross-presentation, previewed here and developed in section 17:</strong> normally <strong>exogenous protein is presented on class II to CD4 cells</strong>, but <strong>cDC1 can present peptides from exogenous protein on class I</strong>. <strong>It is essential for the priming of CD8 T cells.</strong> His reasoning, which he made the class follow: <strong>CD8 cells fight intracellular pathogens such as viruses</strong>, and <strong>a virus-infected ordinary cell displaying peptide on class I cannot itself activate a naive CD8 cell</strong>, because <strong>that needs costimulation</strong>. <strong>Only the cDC1 can.</strong> The mechanism he sketched: <strong>the DC takes up the protein, some of it leaks out of the endosome, and it is then processed by the proteasome and loaded onto class I.</strong></li>
+<li><strong>Development</strong> [S 12]: all the conventional subsets come from <strong>a common dendritic cell precursor</strong>, itself <strong>derived from a myeloid precursor</strong>, and <strong>Flt3 ligand drives the differentiation</strong>.</li>
+<li><strong>Monocyte-derived dendritic cells</strong> arise <strong>from monocytes under inflammatory signals</strong>; their <strong>antigen-presentation capacity is not as high as a conventional dendritic cell’s, but close</strong>.</li>
+<li><strong>Macrophages sit in between:</strong> <strong>less efficient as presenting cells, more specialized in elimination and phagocytosis.</strong></li>
+<li><strong>[verify]</strong> he described a further cell type, <strong>a macrophage morphologically very similar to a dendritic cell, present in the mucosa and in a second tissue whose name does not survive the transcription</strong>, characterized by a receptor for that tissue, and said it <strong>presents antigen almost as efficiently as a dendritic cell</strong>. He named it, but the name is lost.</li>
+</ul>
+<h2 id="8-plasmacytoid-dendritic-cells-and-the-sensing-receptors-s-13-17">8. Plasmacytoid dendritic cells and the sensing receptors [S 13-17]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#8-plasmacytoid-dendritic-cells-and-the-sensing-receptors-s-13-17" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Many cell types produce small amounts of type I interferon upon infection</strong> [S 13].</li>
+<li><strong>The plasmacytoid dendritic cell, also called the natural interferon-producing cell, produces 100 to 1000 times more interferon upon contact with viruses, and does not need a productive infection</strong> [S 13]. He gave the figure as <strong>more than a thousand times what any other infected cell produces</strong>.</li>
+<li><strong>Why the name:</strong> it <strong>resembles a plasma cell</strong>, with <strong>abundant endoplasmic reticulum</strong>, because <strong>it produces a great deal of protein</strong>, namely <strong>type I interferon, that is alpha and beta interferon</strong>.</li>
+<li><strong>Recognition mechanism: TLR7 and TLR9</strong> [S 13]. He put the question to the class: <strong>TLR7 recognizes viral RNA</strong>; <strong>TLR9 recognizes DNA</strong>, which <strong>if present in the cytosol has come from a DNA virus that released its genome there</strong>.</li>
+<li><strong>Function: antiviral innate immunity, and stimulation of adaptive immunity</strong> [S 13]. His gloss: the interferon <strong>alarms the neighbouring cells, which carry the type I interferon receptor</strong>, and <strong>starts a programme that blocks viral propagation and replication</strong>.</li>
+</ul>
+<h3 id="the-innate-receptors-reviewed-from-the-earlier-class-s-14-16">The innate receptors, reviewed from the earlier class [S 14-16]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-innate-receptors-reviewed-from-the-earlier-class-s-14-16" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>PAMPs: pathogen-associated molecular patterns. DAMPs: danger-associated molecular patterns</strong> [S 14].</li>
+<li><strong>Why innate immunity works this way</strong> [S 15]: <strong>microbes evolve rapidly, so innate immunity must focus on broadly expressed molecules characteristic of broad groups of microbes, using pattern-recognition receptors</strong>; <strong>the molecules recognized are essential structural elements common to broad classes of microbes</strong>; and <strong>the receptors are encoded in the germ line</strong>.</li>
+<li><strong>The receptor families</strong> [S 16]:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Receptor</th><th>Outcome [S 16]</th></tr></thead><tbody><tr><td><strong>Toll-like receptors</strong></td><td><strong>Activation.</strong> Some <strong>on the surface</strong>, others such as <strong>TLR7 and TLR9 expressed inside the cell</strong></td></tr><tr><td><strong>Mannose receptors and scavenger receptors</strong></td><td><strong>Phagocytosis of microbes and LDL particles</strong></td></tr><tr><td><strong>NLR and RLR</strong></td><td><strong>Recognition of intracellular bacteria and viruses; activation</strong></td></tr><tr><td><strong>Opsonin receptors: FcR, complement receptors</strong></td><td><strong>Phagocytosis and activation</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>The summary slide</strong> [S 17]: <strong>APCs capture antigens and present them to T cells</strong>; <strong>this leads to T cell activation and pathogen clearance by direct or indirect mechanisms</strong>; <strong>APCs have specialized receptors for sensing pathogen- and danger-associated signals which induce their activation</strong>; and <strong>APC activation enhances their pathogen-clearing capacity and provides stimulatory signals for T cells</strong>.</li>
+</ul>
+<h3 id="the-last-ten-minutes-the-pathways-begun">The last ten minutes: the pathways, begun<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-last-ten-minutes-the-pathways-begun" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>He opened part 2 here with about ten minutes to spare, saying he had hoped for more time. <strong>This material is repeated at the start of the next class and is covered in sections 9 to 11 below.</strong> Three things he said here that the second class does not repeat:</p>
+<ul>
+<li><strong>The fixation experiment in full.</strong> <strong>Take antigen-presenting cells and add antigen, and the specific T cell reacts and expands, which can be measured in vitro.</strong> <strong>Fix the cells before adding the antigen and the response is blocked</strong>, which proves <strong>the protein has to be degraded and processed into small fragments</strong>. <strong>But fix the cells and add peptides of that protein that have been pre-processed, and the activation is recovered.</strong></li>
+<li><strong>Protein turnover as the source of class I peptides:</strong> <strong>every protein in the cell has a lifetime, turning over after several hours or at most some days</strong>; they are <strong>tagged with ubiquitin and degraded by the proteasome</strong>. <strong>Most of the resulting peptides are degraded further into amino acids and reused to make new protein</strong>, but <strong>a percentage survive and are transported into the ER</strong>, where <strong>class I is waiting to be loaded</strong>.</li>
+<li><strong>Why erythrocytes are the exception.</strong> <strong>Class I must be expressed in every nucleated cell, because any cell can be infected by a virus.</strong> <strong>Erythrocytes do not express it</strong>, because <strong>they cannot translate new proteins</strong> and so cannot support a virus. <strong>Class II, by contrast, is restricted to the antigen-presenting cells</strong>, and he said that makes sense <strong>because its function is to activate the CD4 helper response, which then cooperates with the CD8 and other cell-mediated responses.</strong></li>
+</ul>
+<h1 id="part-2-antigen-processing-and-presentation">Part 2. Antigen processing and presentation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#part-2-antigen-processing-and-presentation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<h2 id="9-the-framing-what-t-cells-see-s-19-21">9. The framing: what T cells see [S 19-21]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#9-the-framing-what-t-cells-see-s-19-21" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>T cells recognize peptides derived from proteins processed inside a cell</strong>, displayed on <strong>MHC molecules</strong>.</li>
+<li><strong>The contrast with B cells</strong> [S 19]: <strong>an exposed epitope on a native protein can bind the BCR directly</strong>, whereas <strong>the TCR contacts a bound peptide and the surface of an MHC molecule</strong>. <strong>Whole antigens cannot be recognized by T cells; only processed peptide fragments can</strong> [S 20], and <strong>only on self MHC alleles</strong> [S 20].</li>
+<li><strong>The classic proof he referred back to:</strong> <strong>fixing antigen-presenting cells with formaldehyde</strong>, which showed that <strong>the antigen has to be processed inside the cell</strong> for T cells to be activated.</li>
+<li><strong>The rule of thumb</strong> [S 21]:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th><strong>MHC class I</strong></th><th><strong>MHC class II</strong></th></tr></thead><tbody><tr><td>Antigen source [S 21]</td><td><strong>Protein made in the cell</strong>: endogenous, translated by cytosolic ribosomes</td><td><strong>Protein taken up by the cell</strong>: exogenous</td></tr><tr><td>Which cells present</td><td><strong>Most nucleated cells</strong> present cytosolic peptides</td><td><strong>Professional APCs</strong> present endosomal peptides</td></tr><tr><td>To which T cell</td><td><strong>CD8+ T cells</strong></td><td><strong>CD4+ T cells</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>Why any nucleated cell has class I:</strong> <strong>any nucleated cell can be infected by a virus</strong> and must be able to show the lymphocytes what is being made inside it.</li>
+<li><strong>Class II is the marker that distinguishes the antigen-presenting cells.</strong></li>
+<li><strong>The three APCs</strong>, which he had the class name: <strong>dendritic cells, macrophages and B cells</strong> [S 5].</li>
+<li><strong>The one exception he introduced here: cDC1 dendritic cells can present exogenous protein on class I</strong>, which is <strong>cross-presentation</strong>. <strong>[S 10]: cDC1 are “particularly effective at cross-presenting cell-associated antigen to CD8+ T cells.”</strong></li>
+</ul>
+<h2 id="10-endogenous-pathway-the-proteasome-s-23">10. Endogenous pathway: the proteasome [S 23]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#10-endogenous-pathway-the-proteasome-s-23" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Peptides are generated by protease complexes called proteasomes</strong> [S 23], which he framed as <strong>the machinery for proteostasis in every cell</strong>.</li>
+<li><strong>Ubiquitin tags intracellular proteins for degradation</strong> [S 23]; he specified <strong>ubiquitin accumulating on the lysine residues</strong> of proteins that are <strong>old or misfolded</strong>. <strong>Tagged proteins are fed into proteasomes</strong> [S 23].</li>
+<li><strong>Why infection increases the supply:</strong> the <strong>virus hijacks the translation machinery and the cell makes enormous quantities of protein</strong>, so <strong>many are misfolded</strong>, tagged and degraded, <strong>providing the source of peptides for MHC loading</strong>.</li>
+<li><strong>Structure, as he described it:</strong> a <strong>barrel</strong> of stacked rings. <strong>Two inner rings are catalytic</strong>, each <strong>made of seven subunits</strong>, with the <strong>beta subunits carrying the activity</strong>; the <strong>two outer rings are alpha subunits with no catalytic activity</strong>.</li>
+</ul>
+<h3 id="the-immunoproteasome-s-23">The immunoproteasome [S 23]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-immunoproteasome-s-23" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>A different cleavage motif</strong>, <strong>induced by interferon and by activation</strong>, with its <strong>genes located in the MHC region</strong> [S 23].</li>
+<li><strong>The switch:</strong> on a danger signal, typically <strong>type I interferon</strong>, <strong>three subunits are replaced</strong>, <strong>beta1, beta5 and beta2</strong> by <strong>beta1i, beta5i and beta2i</strong> (the “i” for immunoproteasome).</li>
+<li><strong>What changes:</strong> the immunoproteasome <strong>cleaves preferentially after hydrophobic amino acids</strong>, and also <strong>after basic ones</strong>, and <strong>peptides with those ends bind MHC better</strong>. <strong>The ordinary proteasome’s products are less efficiently loaded.</strong></li>
+<li><strong>His point about the logic:</strong> this <strong>guarantees that antigen presentation is stepped up only in the context of an infection or a comparable signal</strong>. <strong>It happens together with increased expression of the MHC molecules themselves</strong>, since the cell is sensing the same danger signal.</li>
+<li><strong>A further activator subunit, PA28</strong> (transcribed as “pH28”; <strong>[verify]</strong> the name), <strong>induced by interferon gamma alongside beta1i, beta5i and beta2i</strong>, which <strong>accelerates the rate of degradation</strong>.</li>
+<li><strong>In the thymus:</strong>, where T lymphocytes are educated, the cells express <strong>beta1i, beta2i and a thymus-specific subunit, beta5t</strong>, producing <strong>peptides that favour positive selection of T cells</strong>.</li>
+</ul>
+<h2 id="11-endogenous-pathway-peptide-transport-s-24">11. Endogenous pathway: peptide transport [S 24]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#11-endogenous-pathway-peptide-transport-s-24" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Peptides are transported from the cytosol to the rough endoplasmic reticulum</strong> [S 24] by <strong>TAP, the transporter associated with antigen processing</strong>, in the RER membrane. <strong>TAP genes are also located in the MHC region</strong> [S 24].</li>
+<li><strong>TAP is a heterodimer of TAP1 and TAP2</strong>, and <strong>transport requires hydrolysis of ATP</strong>.</li>
+<li><strong>Size matters at two points.</strong> The <strong>proteasome products are longer than what MHC class I takes</strong>; <strong>cytosolic proteases trim them further</strong>, but <strong>too short and they will not load either</strong>, so it is <strong>a balance between protease activity and what the MHC needs</strong>. <strong>Peptides of up to about 20 amino acids are translocated into the ER lumen.</strong></li>
+<li><strong>MHC class I molecules lie in wait in the RER after translation by the ribosomes on its surface</strong> [S 24].</li>
+</ul>
+<h2 id="12-endogenous-pathway-assembly-s-25">12. Endogenous pathway: assembly [S 25]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#12-endogenous-pathway-assembly-s-25" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Chaperones aid peptide/MHC class I assembly</strong> [S 25]: <strong>calnexin, calreticulin and tapasin help fold MHC class I and put it in close proximity to TAP</strong> [S 25]. He singled out <strong>the one chaperone specific to this process, which binds the TAP complex and so holds the MHC close to the channel, raising the chance that a peptide is loaded</strong>; <strong>[S 25] identifies it as tapasin</strong>.</li>
+<li><strong>The class I molecule</strong> is the <strong>alpha chain with three domains, alpha1, alpha2 and alpha3</strong>, of which <strong>alpha1 and alpha2 form the groove</strong>, plus <strong>beta-2 microglobulin</strong>.</li>
+<li><strong>ERp57</strong>, a <strong>thiol oxidoreductase</strong>, <strong>reduces thiol groups to open the groove</strong>, allowing <strong>beta-2 microglobulin assembly and peptide loading</strong>.</li>
+<li><strong>ERAP, an ER aminopeptidase, trims long peptides to a size suitable for the class I groove</strong> [S 25]. <strong>This is where the final trimming happens</strong>, not in the cytosol.</li>
+<li><strong>Quality control:</strong> <strong>the complex is only stable with a peptide bound.</strong> <strong>Without one it is degraded</strong>, and <strong>peptides that are not loaded are translocated back to the cytosol</strong> through <strong>another channel he called 61</strong> (<strong>[verify]</strong> the name). <strong>This guarantees that only high-affinity peptides reach the surface.</strong></li>
+</ul>
+<h2 id="13-viral-interference-with-the-endogenous-pathway-s-26">13. Viral interference with the endogenous pathway [S 26]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#13-viral-interference-with-the-endogenous-pathway-s-26" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Because this pathway is the defence against intracellular pathogens, and viruses adapt fast, viruses have evolved to block it at almost every step</strong> [S 26 maps processing, chaperone functions, MHC degradation and trafficking]. His examples:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Step blocked</th><th>Consequence</th></tr></thead><tbody><tr><td><strong>Proteasome action</strong></td><td><strong>No peptides are generated</strong>, so none can be presented</td></tr><tr><td><strong>The TAP channel</strong></td><td><strong>Peptides cannot be translocated into the ER</strong>, so none are loaded</td></tr><tr><td><strong>Vesicle transport from ER to Golgi</strong></td><td><strong>Loaded MHC never reaches the surface</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>The counter-measure:</strong> <strong>natural killer cells recognize cells that do not express MHC on the surface.</strong> So <strong>a virus cannot abolish MHC expression completely</strong>, because <strong>that would elicit a strong NK response</strong>. He said NK cells would be covered later.</li>
+</ul>
+<h2 id="14-exogenous-pathway-uptake-and-processing-s-27">14. Exogenous pathway: uptake and processing [S 27]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#14-exogenous-pathway-uptake-and-processing-s-27" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Peptides are generated from internalized antigens in endocytic vesicles</strong> [S 27]: <strong>particles are taken into endosomes</strong>, <strong>endosomes fuse with lysosomes</strong>, and <strong>the contents are degraded</strong>. <strong>Simultaneously, MHC class II molecules are produced and exported from the ER in vesicles</strong> [S 27].</li>
+<li><strong>Routes of uptake</strong> he listed: <strong>clathrin-coated pits</strong>, as with the <strong>BCR</strong>, which <strong>engages the antigen and is internalized</strong>; <strong>phagocytosis</strong>; and <strong>macropinocytosis</strong>.</li>
+<li><strong>The proteases are the cathepsins</strong>, present in <strong>endosomes and lysosomes</strong>. <strong>Several families</strong>; he named <strong>cathepsin S</strong> as the most important, <strong>trimming peptides into fragments prone to bind MHC class II</strong>.</li>
+</ul>
+<h2 id="15-exogenous-pathway-the-invariant-chain-s-28">15. Exogenous pathway: the invariant chain [S 28]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#15-exogenous-pathway-the-invariant-chain-s-28" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>The problem he posed:</strong> <strong>class II is also made in the ER, alongside class I, so why does it not capture the TAP-delivered endogenous peptides?</strong></li>
+<li><strong>The answer: the invariant chain (Ii)</strong>, a <strong>transmembrane protein that blocks the class II groove</strong>, <strong>preventing peptides from binding too early in the ER</strong> [S 28].</li>
+<li><strong>It also routes the molecule:</strong> <strong>sorting signals in the Ii cytoplasmic tail direct class II-containing vesicles to the peptide-containing endocytic compartments</strong> [S 28], by way of the <strong>Golgi</strong>.</li>
+<li><strong>In the endocytic compartment, Ii is degraded by proteolysis down to CLIP, the class II-associated invariant chain</strong> [S 28], which <strong>still occupies the groove and binds it with high affinity</strong>. <strong>At that point the molecule is ready to load exogenous peptide.</strong></li>
+<li><strong>HLA-DM exchanges CLIP out of the groove for a peptide fragment</strong> [S 28]. He described DM as <strong>structurally very similar and highly homologous to class II but not itself binding peptide</strong>, acting as <strong>a catalyst</strong> for CLIP removal, so that <strong>only high-affinity peptides displace it</strong>.</li>
+<li><strong>An inhibitor of HLA-DM</strong> also exists, which he named as <strong>HLA-DO</strong> (transcribed as “EO”; <strong>[Notes]</strong> Rock, Reits and Neefjes name <strong>HLA-DO</strong> as the co-chaperone that competes for DM binding and so negatively regulates peptide loading, which settles it). <strong>On an interferon gamma response or a danger signal, the APC increases HLA-DM and reduces the inhibitor</strong>, favouring loading.</li>
+</ul>
+<h3 id="why-high-affinity-matters">Why high affinity matters<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#why-high-affinity-matters" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>The dendritic cell takes up antigen in the periphery, gets activated, and migrates to the draining lymph node to present to T cells.</strong> The peptide therefore <strong>has to stay bound for a long time, documented as days</strong>. <strong>Dissociation rates are very low</strong>, for class II and class I alike. <strong>If a peptide does detach, the molecule is unstable and is internalized.</strong></li>
+</ul>
+<h3 id="march1-and-surface-turnover">MARCH1 and surface turnover<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#march1-and-surface-turnover" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>A ubiquitin ligase he called MARCH1</strong> (transcribed as “MAX1” and “Marks1”; <strong>[Notes]</strong> Rock, Reits and Neefjes give <strong>MARCH-1, membrane-associated RING-CH1</strong>, and also record that <strong>IL-10 induces it</strong>, which settles the name and matches his IL-10 point in section 6) <strong>adds ubiquitin to the cytosolic domains of class I and class II</strong>, giving them <strong>a high turnover</strong>.</li>
+<li><strong>An immature or inactive APC has high MARCH1 activity</strong>, so <strong>surface molecules turn over very quickly</strong>. <strong>On activation or maturation MARCH1 expression falls</strong>, so <strong>what was taken up in the periphery stays fixed on the surface</strong> and can be shown in the lymph node.</li>
+</ul>
+<h2 id="16-the-two-pathways-compared-s-29-33">16. The two pathways compared [S 29-33]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#16-the-two-pathways-compared-s-29-33" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th><strong>Endogenous, MHC class I</strong></th><th><strong>Exogenous, MHC class II</strong></th></tr></thead><tbody><tr><td><strong>Cell and antigen source</strong> [S 30]</td><td><strong>Any cell; endogenous antigen</strong></td><td><strong>APC only; exogenous antigen</strong></td></tr><tr><td><strong>Processing</strong> [S 31]</td><td><strong>Cytosolic; the proteasome</strong>, switching to the <strong>immunoproteasome</strong> when the cell senses infection through interferon</td><td><strong>Endosomal; cathepsins</strong></td></tr><tr><td><strong>Chaperones</strong> [S 32]</td><td><strong>Calnexin, calreticulin, ERp57, and tapasin as the one specific to this pathway</strong></td><td><strong>The invariant chain</strong>, which both <strong>stabilizes the complex</strong> and <strong>keeps out the TAP-delivered endogenous peptides</strong></td></tr><tr><td><strong>MHC transport</strong> [S 33]</td><td><strong>ER to the surface</strong></td><td><strong>Vesicles that must fuse with the lysosome first</strong></td></tr><tr><td><strong>Presented to</strong> [S 37]</td><td><strong>CD8 T cells</strong></td><td><strong>CD4 T cells</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>[verify]</strong> the transcription of this summary is badly degraded in places (“endogenous is endogenous, and endogenous is endogenous”); the table above follows the slides, which he was reading.</li>
+</ul>
+<h2 id="17-the-two-exceptions">17. The two exceptions<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#17-the-two-exceptions" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="cross-presentation-s-34-35">Cross-presentation [S 34-35]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#cross-presentation-s-34-35" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Exogenous antigens are redirected into the endogenous pathway</strong>, allowing <strong>presentation on MHC class I and priming of CD8 T-cell responses</strong> [S 34]. <strong>Dendritic cells appear to be the primary cross-presenting cell type, and so far the only APCs to show this activity in vivo</strong> [S 34]; he specified <strong>cDC1</strong>.</li>
+<li><strong>The steps</strong> [S 35]: <strong>capture of tumour or infected cells</strong>; <strong>antigen transfer from endosomes to the cytoplasm</strong>; <strong>processing by the proteasome</strong>; <strong>presentation on class I MHC to CD8 T cells</strong>.</li>
+<li><strong>Why the proteasome is required</strong>, in his account: the peptide produced <strong>must be exactly the same as the one displayed by the infected cells the CD8 cell will go on to kill</strong>, so it <strong>has to be generated by the same machinery</strong>.</li>
+<li><strong>Why it matters: this is how naive CD8 T cells are primed.</strong> A <strong>naive CD8 cell needs more than the TCR signal: it needs costimulation and cytokines, which only an APC provides.</strong> <strong>An ordinary infected cell displaying antigen on class I will not activate a naive CD8 cell</strong>; it is <strong>more likely to induce tolerance or anergy</strong>.</li>
+<li><strong>[verify]</strong> he named <strong>two transcription factors essential for the cross-presenting subset</strong> (“the ERK and the BAP”); the names do not survive the transcription.</li>
+</ul>
+<h3 id="endogenous-antigen-on-class-ii">Endogenous antigen on class II<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#endogenous-antigen-on-class-ii" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Very rare</strong>, in <strong>cells undergoing autophagy or macroautophagy</strong> under stress. <strong>Parts of the cell are degraded and the autophagosome fuses with the lysosome</strong>, so <strong>the material is processed by lysosomal enzymes and can be displayed on class II</strong>.</li>
+</ul>
+<h3 id="one-viral-protein-three-t-cell-encounters-s-36">One viral protein, three T-cell encounters [S 36]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#one-viral-protein-three-t-cell-encounters-s-36" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>He worked this through with influenza.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Presenting cell [S 36]</th><th>Route of the viral protein</th><th>T-cell encounter</th></tr></thead><tbody><tr><td><strong>Infected airway cell</strong></td><td><strong>Made inside the cell; MHC I at the surface</strong></td><td><strong>An effector CD8 T cell recognizes its target.</strong> He stressed this cell <strong>can only be recognized by a CD8 cell already activated by an APC</strong></td></tr><tr><td><strong>Activated dendritic cell (cDC2)</strong></td><td><strong>Captured protein enters endosomes and yields MHC II ligands</strong></td><td><strong>A naive CD4 T cell is primed.</strong> The CD4 cell then <strong>helps the humoral response to make antibodies</strong> and <strong>helps CD8 cells, as the Th1 subtype</strong></td></tr><tr><td><strong>Activated dendritic cell (cDC1)</strong></td><td><strong>Captured protein supplies a peptide for the DC’s own MHC I</strong></td><td><strong>A naive CD8 T cell is cross-primed.</strong> He called cDC1 <strong>the most important</strong>, as <strong>the cells that prime naive cytotoxic CD8 T cells</strong></td></tr></tbody></table></div>
+<h2 id="18-the-mhc-and-transplantation-how-the-loci-were-found-m-4-8">18. The MHC and transplantation: how the loci were found [M 4-8]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#18-the-mhc-and-transplantation-how-the-loci-were-found-m-4-8" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>From here on the slides are the second deck, marked [M n].</strong></p>
+<ul>
+<li><strong>Why the MHC matters at all</strong> [M 4]: <strong>the TCR only recognizes antigens associated with cell structures</strong>; <strong>the cell proteins responsible for antigen presentation are encoded by the major histocompatibility genes</strong>; <strong>the MHC is an extended locus containing a high number of extremely polymorphic genes which determine the fate of transplants</strong>; and there are <strong>two main types, class I and class II molecules</strong>.</li>
+<li><strong>What the TCR actually contacts</strong> [M 6]: <strong>an antigenic residue of the peptide</strong>, <strong>a polymorphic residue of the MHC</strong>, while <strong>another antigenic residue sits in the MHC pocket</strong>.</li>
+<li><strong>The MHC did not evolve for transplantation.</strong> It was <strong>found through graft rejection</strong> in <strong>early twentieth-century experiments</strong>: <strong>a graft transplanted into a mouse or a person is very likely to be rejected quickly</strong>, and <strong>certain loci in the genome were identified as responsible</strong>, <strong>before anyone knew what the immune system or these molecules did</strong>. <strong>Those loci turned out to encode the MHC molecules.</strong></li>
+<li><strong>The inbred-mouse experiment</strong>, as he described it:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Donor to recipient</th><th>Outcome</th></tr></thead><tbody><tr><td><strong>One inbred strain to another inbred strain</strong></td><td><strong>Rejected very fast</strong></td></tr><tr><td><strong>A parental strain to the F1 hybrid</strong> of the two strains</td><td><strong>Accepted</strong></td></tr><tr><td><strong>The F1 hybrid to a parental strain</strong></td><td><strong>Rejected</strong></td></tr></tbody></table></div>
+<ul>
+<li>
+<p><strong>[M 5] states it in the same three steps:</strong> <strong>transplantation between syngeneic mice is accepted but between allogeneic mice is rejected</strong>; <strong>tissue acceptance or rejection is inherited in mouse strains, so there are genes responsible, the histocompatibility genes</strong>; and <strong>polymorphic genes with many alleles determine the efficacy of transplantation</strong>.</p>
+</li>
+<li>
+<p><strong>Inbred strains</strong> are produced by <strong>crossing siblings over many generations</strong> until <strong>all the offspring are genetically identical, like clones</strong>.</p>
+</li>
+<li>
+<p><strong>The conclusion: the responsible alleles segregate by Mendelian rules</strong>, which is what <strong>allowed the loci to be mapped</strong>.</p>
+</li>
+<li>
+<p><strong>Nomenclature:</strong> <strong>in humans the term is HLA, human leukocyte antigens</strong>; <strong>in mice it is H-2</strong>.</p>
+</li>
+<li>
+<p><strong>These antigens are responsible for graft rejection, and also for reactions in blood transfusion when the match is wrong.</strong></p>
+</li>
+<li>
+<p><strong>[M 8] adds the history:</strong> <strong>HLA are the human leukocyte antigens, equivalent to the H-2 molecules in mice</strong>; <strong>blood transfusion and organ transplantation showed their importance in humans</strong>; <strong>allo-antisera recognize allo-antigens in transfused individuals, multiparous women and transplant recipients</strong>; and <strong>class I (A, B and C) was characterized first, DR, DP and DQ (class II) later</strong>.</p>
+</li>
+</ul>
+<h2 id="19-the-mhc-locus-m-7-9-13">19. The MHC locus [M 7, 9, 13]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#19-the-mhc-locus-m-7-9-13" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Located on the short arm of chromosome 6</strong> [M 13: <strong>three classical class I loci on one chromosome 6</strong>, in the order <strong>HLA-B, HLA-C, HLA-A</strong>].</li>
+<li><strong>Three class I genes: A, B and C.</strong> <strong>Three class II genes: DP, DQ and DR</strong> [M 8, 13; <strong>M 13</strong>: <strong>each class I locus encodes a class I heavy chain, and class II also has multiple genes in the DP, DQ and DR regions</strong>].</li>
+<li><strong>The two types compared</strong> [M 7]:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th><strong>Class I</strong></th><th><strong>Class II</strong></th></tr></thead><tbody><tr><td><strong>Expressed by nucleated cells</strong></td><td><strong>Expressed by antigen-presenting cells: macrophages, B cells, dendritic cells</strong></td></tr><tr><td><strong>Present fragments of cytosolic proteins to CD8+ T cells</strong></td><td><strong>Present fragments of proteins taken up by endocytosis</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>The genes all lie very close together in a small region</strong>, so <strong>recombination at meiosis is very rare, less than 1%</strong>. <strong>The whole set therefore segregates together as a haplotype.</strong></li>
+<li><strong>Three regions:</strong></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Region</th><th>Contents</th></tr></thead><tbody><tr><td><strong>Class I</strong></td><td><strong>The class I molecules</strong>, plus <strong>other elements involved in antigen presentation: TAP and the proteasome subunits</strong></td></tr><tr><td><strong>Class II</strong></td><td><strong>DP, DQ and DR</strong>, plus <strong>HLA-DM</strong></td></tr><tr><td><strong>Class III</strong></td><td><strong>No antigen-presentation elements</strong>, but <strong>molecules involved in immune responses: complement factors and cytokines</strong></td></tr></tbody></table></div>
+<p><strong>The three-region breakdown, the class III region, the under-1% recombination rate and the non-classical molecules are from the transcript alone; [M 9] and [M 11] show the genetic map but their content is image-only.</strong></p>
+<ul>
+<li><strong>Class II molecules are heterodimers whose two genes always lie close together</strong>, so <strong>DP assembles with its own genes and DQ with its own</strong>; <strong>class I genes are spread over a somewhat longer distance</strong>.</li>
+<li><strong>Non-classical class I molecules</strong> also exist, which he gave as <strong>“HLA-E, E and F”</strong> (<strong>[verify]</strong>: one of the three letters is wrong in the transcription, and <strong>neither deck names them</strong>); <strong>the main ones remain A, B and C</strong>.</li>
+<li><strong>Structure</strong> he skipped: <strong>“you already saw the video of the MHC structure.”</strong> The one point he made from the figure: <strong>the loaded peptide interacts with the TCR complex together with the MHC itself</strong>.</li>
+</ul>
+<h2 id="20-polygeny-and-polymorphism-m-12-25">20. Polygeny and polymorphism [M 12-25]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#20-polygeny-and-polymorphism-m-12-25" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>He called these <strong>the most important thing about the MHC</strong>. <strong>[M 12] and [M 21] state the three properties twice, as the spine of this part of the deck: MHC are polygenic; MHC genes are highly polymorphic; MHC genes are co-dominantly expressed.</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th><strong>Polygeny</strong></th><th><strong>Polymorphism</strong></th></tr></thead><tbody><tr><td>What it means [M 14]</td><td><strong>Different genes encode the same type of molecules, functionally similar: HLA A, B and C, or DR, DP and DQ.</strong> His version: <strong>more than one gene doing the same job</strong></td><td><strong>There are many alleles for MHC molecules.</strong> His version: <strong>each gene differs widely among the population</strong>, and it is <strong>the most polymorphic region of the genome</strong></td></tr><tr><td>Consequence</td><td><strong>Each cell displays a wider repertoire</strong></td><td><strong>Any two of you have different MHC molecules and display different peptides</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>Codominance</strong> [M 22]: <strong>codominance puts both parental products on one cell.</strong> <strong>Two inherited haplotypes, one from each parent, are both expressed</strong>, so for example <strong>an A*01 product and an A*25 product appear on the same cell</strong>. His version: <strong>there is no allelic exclusion</strong>, <strong>the maternal and paternal A, B and C are all expressed</strong>, so <strong>a heterozygous person, which is the likely case, expresses six different class I molecules at once</strong>. <strong>[M 23] works the haplotype inheritance through for four possible children of one couple.</strong></li>
+<li><strong>The biological reason for all three properties, as he put it:</strong> the <strong>greater the diversity of MHC expressed, the more chances of presenting peptides from any given pathogen</strong>, so <strong>viruses and bacteria cannot adapt quickly enough to evade the response</strong>. <strong>If everyone had the same MHC molecules, a pathogen could mutate to escape presentation.</strong> <strong>Polymorphism therefore contributes to the survival of the species.</strong></li>
+<li><strong>[M 25] splits that into the two levels he was running together</strong>:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>Mechanism [M 25]</th><th>Consequence [M 25]</th></tr></thead><tbody><tr><td><strong>Individual survival</strong></td><td><strong>Expression of several different MHC molecules per individual</strong> (polygeny and codominance)</td><td><strong>A broad repertoire of antigens can be presented</strong></td></tr><tr><td><strong>Species survival</strong></td><td><strong>Different MHC molecules among individuals</strong> (polymorphism)</td><td><strong>Different individuals would present different peptides from the same antigen</strong>, giving <strong>variation in susceptibility to pathogens</strong> and so <strong>spreading pathogen control</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>The cost: this is what drives alloreactive responses and graft rejection.</strong> <strong>If we all had the same MHC we would tolerate transplants from one another very efficiently</strong>; because of the high polymorphism, <strong>a graft is likely to be rejected unless the MHC is matched.</strong></li>
+</ul>
+<h3 id="where-the-polymorphism-sits-and-what-this-means-for-typing">Where the polymorphism sits, and what this means for typing<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#where-the-polymorphism-sits-and-what-this-means-for-typing" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th><strong>Class I</strong></th><th><strong>Class II</strong></th></tr></thead><tbody><tr><td>Polymorphic regions</td><td><strong>The groove</strong>, that is <strong>alpha1 and alpha2</strong>, <strong>alpha1 most of all</strong></td><td><strong>Only the beta chain.</strong> <strong>DR is the clearest example: the DR alpha chain is not polymorphic at all and is the same in everybody</strong></td></tr><tr><td>Typing for transplant</td><td><strong>Both have to be sequenced</strong></td><td><strong>Only the beta chain is analysed</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>The allele counts he gave:</strong> <strong>more than 10,000 alleles described for MHC class I</strong>, and <strong>more than 5,000 for MHC class II DR beta</strong>. <strong>“The diversity is humongous.”</strong> <strong>Neither deck gives these two figures</strong>, so they are from the transcript alone.</li>
+</ul>
+<h3 id="hla-typing-nomenclature-m-19-20">HLA typing nomenclature [M 19-20]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#hla-typing-nomenclature-m-19-20" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>This is the slide he stopped on.</p>
+<ul>
+<li><strong>Alleles are written as locus, asterisk, then two fields</strong>, for example <strong>DRB1*01:01, DRB1*01:02, DRB1*01:03</strong>, and likewise <strong>DRB1*03:xx, DRB1*04:xx, DRB1*07:xx</strong> [M 19].</li>
+<li><strong>A full typing</strong> [M 19] gives both alleles at each locus, for example <strong>A*03:01 A*11:02 B*07:01 B*08:05 C*02:03 C*05:01 DRB1*03:01 DRB1*07:01</strong>.</li>
+<li><strong>Low resolution</strong> drops the second field: <strong>A*03 A*11 B*07 B*08 C*02 C*05 DRB1*03 DRB1*07</strong> [M 19].</li>
+<li><strong>The scale of the diversity</strong> [M 20], from the BMDW donor database <strong>in 2010</strong>: <strong>1,166,431 different phenotypes</strong>, of which <strong>48% were unique, that is 561,569 occurring only once in the database</strong>, and <strong>one in fifteen donors and cord blood units still added a new HLA-A, -B, -DR split phenotype</strong>.</li>
+<li><strong>He stopped here</strong>, at <strong>the nomenclature</strong>, and <strong>deferred transplants to the next class.</strong></li>
+</ul>
+<h3 id="not-reached-m-26-29">Not reached [M 26-29]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#not-reached-m-26-29" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>The last four slides of the deck were not covered</strong>, and he did not say when they would be. They are worth reading before the test:</p>
+<ul>
+<li><strong>MHC and disease predisposition</strong> [M 26]: <strong>the MHC determines responsiveness to immunogens</strong>; <strong>lack of response against infectious agents or tumours gives disease</strong>; <strong>an inappropriate response mounted, that is autoimmunity or hypersensitivity, also gives disease</strong>.</li>
+<li><strong>The worked example</strong> [M 27]: <strong>B53 is associated with recovery from malaria</strong>, and is <strong>a very common allele in Africa, where malaria is endemic, and very rare elsewhere</strong>.</li>
+<li><strong>The deck’s own summary</strong> [M 29]: <strong>MHC genes encode the proteins responsible for antigen presentation to T cells</strong>; <strong>MHC proteins are heterodimers with highly variable domains forming the peptide-binding site</strong>; <strong>MHC I is expressed in nucleated cells and presents endogenous peptides to CD8 T cells</strong>; <strong>MHC II is expressed by APCs and presents exogenous peptides to CD4 T cells</strong>; <strong>MHC genes are characterized by polygenicity, polymorphism and codominant expression</strong>; and <strong>differences in MHC expression are responsible for transplant rejection, responsiveness to antigens and predisposition to autoimmune disease</strong>.</li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-41" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#fmcii-antigen-processing-and-presentation" data-for="fmcii-antigen-processing-and-presentation">FMCII Antigen processing and presentation</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="depth-1"><a href="#resources" data-for="resources">Resources</a></li><li class="depth-1"><a href="#exam-flags-from-the-lecturer" data-for="exam-flags-from-the-lecturer">Exam flags from the lecturer</a></li><li class="depth-0"><a href="#part-1-antigen-presenting-cells" data-for="part-1-antigen-presenting-cells">Part 1. Antigen-presenting cells</a></li><li class="depth-1"><a href="#1-what-an-antigen-presenting-cell-is-for-s-2-4" data-for="1-what-an-antigen-presenting-cell-is-for-s-2-4">1. What an antigen-presenting cell is for [S 2-4]</a></li><li class="depth-1"><a href="#2-the-three-antigen-presenting-cells-s-5-8" data-for="2-the-three-antigen-presenting-cells-s-5-8">2. The three antigen-presenting cells [S 5, 8]</a></li><li class="depth-1"><a href="#3-morphology-s-6" data-for="3-morphology-s-6">3. Morphology [S 6]</a></li><li class="depth-1"><a href="#4-apcs-occupy-different-sites-in-a-lymph-node-s-7" data-for="4-apcs-occupy-different-sites-in-a-lymph-node-s-7">4. APCs occupy different sites in a lymph node [S 7]</a></li><li class="depth-1"><a href="#5-dendritic-cells-as-professional-apcs-s-9" data-for="5-dendritic-cells-as-professional-apcs-s-9">5. Dendritic cells as professional APCs [S 9]</a></li><li class="depth-1"><a href="#6-maturation-and-migration-s-11" data-for="6-maturation-and-migration-s-11">6. Maturation and migration [S 11]</a></li><li class="depth-2"><a href="#why-b-cells-do-not-upregulate-mhc" data-for="why-b-cells-do-not-upregulate-mhc">Why B cells do not upregulate MHC</a></li><li class="depth-1"><a href="#7-dendritic-cell-subsets-and-apc-development-s-10-12" data-for="7-dendritic-cell-subsets-and-apc-development-s-10-12">7. Dendritic cell subsets and APC development [S 10, 12]</a></li><li class="depth-1"><a href="#8-plasmacytoid-dendritic-cells-and-the-sensing-receptors-s-13-17" data-for="8-plasmacytoid-dendritic-cells-and-the-sensing-receptors-s-13-17">8. Plasmacytoid dendritic cells and the sensing receptors [S 13-17]</a></li><li class="depth-2"><a href="#the-innate-receptors-reviewed-from-the-earlier-class-s-14-16" data-for="the-innate-receptors-reviewed-from-the-earlier-class-s-14-16">The innate receptors, reviewed from the earlier class [S 14-16]</a></li><li class="depth-2"><a href="#the-last-ten-minutes-the-pathways-begun" data-for="the-last-ten-minutes-the-pathways-begun">The last ten minutes: the pathways, begun</a></li><li class="depth-0"><a href="#part-2-antigen-processing-and-presentation" data-for="part-2-antigen-processing-and-presentation">Part 2. Antigen processing and presentation</a></li><li class="depth-1"><a href="#9-the-framing-what-t-cells-see-s-19-21" data-for="9-the-framing-what-t-cells-see-s-19-21">9. The framing: what T cells see [S 19-21]</a></li><li class="depth-1"><a href="#10-endogenous-pathway-the-proteasome-s-23" data-for="10-endogenous-pathway-the-proteasome-s-23">10. Endogenous pathway: the proteasome [S 23]</a></li><li class="depth-2"><a href="#the-immunoproteasome-s-23" data-for="the-immunoproteasome-s-23">The immunoproteasome [S 23]</a></li><li class="depth-1"><a href="#11-endogenous-pathway-peptide-transport-s-24" data-for="11-endogenous-pathway-peptide-transport-s-24">11. Endogenous pathway: peptide transport [S 24]</a></li><li class="depth-1"><a href="#12-endogenous-pathway-assembly-s-25" data-for="12-endogenous-pathway-assembly-s-25">12. Endogenous pathway: assembly [S 25]</a></li><li class="depth-1"><a href="#13-viral-interference-with-the-endogenous-pathway-s-26" data-for="13-viral-interference-with-the-endogenous-pathway-s-26">13. Viral interference with the endogenous pathway [S 26]</a></li><li class="depth-1"><a href="#14-exogenous-pathway-uptake-and-processing-s-27" data-for="14-exogenous-pathway-uptake-and-processing-s-27">14. Exogenous pathway: uptake and processing [S 27]</a></li><li class="depth-1"><a href="#15-exogenous-pathway-the-invariant-chain-s-28" data-for="15-exogenous-pathway-the-invariant-chain-s-28">15. Exogenous pathway: the invariant chain [S 28]</a></li><li class="depth-2"><a href="#why-high-affinity-matters" data-for="why-high-affinity-matters">Why high affinity matters</a></li><li class="depth-2"><a href="#march1-and-surface-turnover" data-for="march1-and-surface-turnover">MARCH1 and surface turnover</a></li><li class="depth-1"><a href="#16-the-two-pathways-compared-s-29-33" data-for="16-the-two-pathways-compared-s-29-33">16. The two pathways compared [S 29-33]</a></li><li class="depth-1"><a href="#17-the-two-exceptions" data-for="17-the-two-exceptions">17. The two exceptions</a></li><li class="depth-2"><a href="#cross-presentation-s-34-35" data-for="cross-presentation-s-34-35">Cross-presentation [S 34-35]</a></li><li class="depth-2"><a href="#endogenous-antigen-on-class-ii" data-for="endogenous-antigen-on-class-ii">Endogenous antigen on class II</a></li><li class="depth-2"><a href="#one-viral-protein-three-t-cell-encounters-s-36" data-for="one-viral-protein-three-t-cell-encounters-s-36">One viral protein, three T-cell encounters [S 36]</a></li><li class="depth-1"><a href="#18-the-mhc-and-transplantation-how-the-loci-were-found-m-4-8" data-for="18-the-mhc-and-transplantation-how-the-loci-were-found-m-4-8">18. The MHC and transplantation: how the loci were found [M 4-8]</a></li><li class="depth-1"><a href="#19-the-mhc-locus-m-7-9-13" data-for="19-the-mhc-locus-m-7-9-13">19. The MHC locus [M 7, 9, 13]</a></li><li class="depth-1"><a href="#20-polygeny-and-polymorphism-m-12-25" data-for="20-polygeny-and-polymorphism-m-12-25">20. Polygeny and polymorphism [M 12-25]</a></li><li class="depth-2"><a href="#where-the-polymorphism-sits-and-what-this-means-for-typing" data-for="where-the-polymorphism-sits-and-what-this-means-for-typing">Where the polymorphism sits, and what this means for typing</a></li><li class="depth-2"><a href="#hla-typing-nomenclature-m-19-20" data-for="hla-typing-nomenclature-m-19-20">HLA typing nomenclature [M 19-20]</a></li><li class="depth-2"><a href="#not-reached-m-26-29" data-for="not-reached-m-26-29">Not reached [M 26-29]</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../../../../../Medical-Degree/Year-1/Transcripts/Transcript-log" class="internal">Transcript log</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../../../../postscript.js" type="module" data-persist="true"></script></html>
