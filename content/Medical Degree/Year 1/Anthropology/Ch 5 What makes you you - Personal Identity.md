@@ -21,10 +21,11 @@ sources: ["05_Anthropology_-_Personal_Identity.pptx", "05_Personal_Identity_from
 
 ## 1. Two problems of personal identity [Slides]
 
-| | Problem 1: Loss of memory | Problem 2: Bodily change |
-|---|---|---|
-| Case | A woman found in the street in **Perpignan** had completely lost her memory; she called herself **Mary** (birth name: **Lucy**) | Cells and atoms of our body change all the time (digestion, elimination): **not a single atom of me-at-2-years-old remains** |
-| Question | Is Mary the same person as Lucy, or a "new" person? | Am I still the same person, the same body, if all the parts have been replaced? |
+|          | Problem 1: Loss of memory                                                                                                       | Problem 2: Bodily change                                                                                                     |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Case     | A woman found in the street in **Perpignan** had completely lost her memory; she called herself **Mary** (birth name: **Lucy**) | Cells and atoms of our body change all the time (digestion, elimination): **not a single atom of me-at-2-years-old remains** |
+| Question | Is Mary the same person as Lucy, or a "new" person?                                                                             | Am I still the same person, the same body, if all the parts have been replaced?                                              |
+|          |                                                                                                                                 |                                                                                                                              |
 
 ## 2. Overview of the solutions [Slides]
 
