@@ -24,13 +24,13 @@ sources: ["12_Meaning_of_Human_History.pptx", "12_Burdett_Myth_of_Progress.pdf"]
 4. The absence of any **"meta-narrative"** (post-modernity)
 5. **Transhumanism**
 
-| # | Conception | Meaning of my life | Problem (slides) |
-|---|---|---|---|
-| 1 | **Cyclical** (Ecclesiastes 1:9 "nothing new under the sun"; **Mayan calendar**) | Like a **relay race**: pass on the baton, one link in the infinite chain of generations | Very ancient ("primitive?") conception; **scientific evidence** shows **linear, non-reversible** evolutions (writing, technology, globalisation) |
-| 2 | **Providence** (Jewish and Christian) | History guided by God towards a final accomplishment | (no problem listed; the model the others imitate) |
-| 3 | **Progress** (modern, secular) | If I fight on "the **right side of History**", my life contributes to Progress and I will be **judged a just person by future generations** | (1) still a kind of **religious faith**; (2) **individual death** |
-| 4 | **End of meta-narratives** (Nietzsche, Lyotard) | My life cannot take meaning from a general meaning of Humanity | Can humans **really live** without a meaning of their life? |
-| 5 | **Transhumanism** | Technology will give **victory over individual death** | Still religious faith; **progress away from humanity** |
+| #   | Conception                                                                      | Meaning of my life                                                                                                                          | Problem (slides)                                                                                                                                 |
+| --- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1   | **Cyclical** (Ecclesiastes 1:9 "nothing new under the sun"; **Mayan calendar**) | Like a **relay race**: pass on the baton, one link in the infinite chain of generations                                                     | Very ancient ("primitive?") conception; **scientific evidence** shows **linear, non-reversible** evolutions (writing, technology, globalisation) |
+| 2   | **Providence** (Jewish and Christian)                                           | History guided by God towards a final accomplishment                                                                                        | (no problem listed; the model the others imitate)                                                                                                |
+| 3   | **Progress** (modern, secular)                                                  | If I fight on "the **right side of History**", my life contributes to Progress and I will be **judged a just person by future generations** | (1) still a kind of **religious faith**; (2) **individual death**                                                                                |
+| 4   | **End of meta-narratives** (Nietzsche, Lyotard)                                 | My life cannot take meaning from a general meaning of Humanity                                                                              | Can humans **really live** without a meaning of their life?                                                                                      |
+| 5   | **Transhumanism**                                                               | Technology will give **victory over individual death**                                                                                      | Still religious faith; **progress away from humanity**                                                                                           |
 
 ## 3. Cyclical history [Slides]
 - See above. Meaning = relay race. Problem: history has irreversible linear developments.
