@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><script>(function(){try{var p=window.location.pathname;if(p.indexOf('password-gate')===-1&&sessionStorage.getItem('med_auth')!=='1'){window.location.replace('/quartz-med-site/static/password-gate.html');}}catch(e){}})();</script><title>IOSI Reading the electrocardiogram | Medicine Notes</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Medicine Notes"/><meta property="og:title" content="IOSI Reading the electrocardiogram | Medicine Notes"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="IOSI Reading the electrocardiogram | Medicine Notes"/><meta name="twitter:description" content="IOSI Reading the electrocardiogram Sources ECG (automatic transcription, errors corrected)."/><meta property="og:description" content="IOSI Reading the electrocardiogram Sources ECG (automatic transcription, errors corrected)."/><meta property="og:image:alt" content="IOSI Reading the electrocardiogram Sources ECG (automatic transcription, errors corrected)."/><meta property="og:image" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta property="og:image:url" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta name="twitter:image" content="https://simonbarreras.github.io/quartz-med-site/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="simonbarreras.github.io/quartz-med-site"/><meta property="og:url" content="https://simonbarreras.github.io/quartz-med-site/Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Reading-the-electrocardiogram"/><meta property="twitter:url" content="https://simonbarreras.github.io/quartz-med-site/Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Reading-the-electrocardiogram"/><link rel="icon" href="../../../../../static/icon.png"/><meta name="description" content="IOSI Reading the electrocardiogram Sources ECG (automatic transcription, errors corrected)."/><meta name="generator" content="Quartz"/><link href="../../../../../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvcXVhcnR6LW1lZC1zaXRlL3F1YXJ0ei1tZWQtc2l0ZS9xdWFydHovY29tcG9uZW50cy9zdHlsZXMiLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../../../../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../../../../../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://simonbarreras.github.io/quartz-med-site/index.xml"/></head><body data-slug="Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Reading-the-electrocardiogram"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../../../../..">Medicine Notes</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-271"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-271" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div><div class="added-today desktop-only"><h3>Added today</h3><ul><li data-added="1797408011"><a href="../../../../../Medical-Degree/Year-1/Anthropology/00-Exam-morning---MUST-KNOW" class="internal">00 Exam morning - MUST KNOW</a></li><li data-added="1797408011"><a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-HLA,-transplantation-and-graft-rejection" class="internal">FMCII HLA, transplantation and graft rejection</a></li><li data-added="1797408011"><a href="../../../../../Medical-Degree/Year-1/FMCII/Lectures/Lecture-notes/FMCII-T-cell-accessory-molecules" class="internal">FMCII T cell accessory molecules</a></li><li data-added="1797408011"><a href="../../../../../Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Reading-the-electrocardiogram" class="internal">IOSI Reading the electrocardiogram</a></li></ul><p class="added-today-empty" style="display: none">Nothing added in the last 24 hours.</p></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../../../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/">Medical Degree</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/Year-1/">Year 1</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/">Integrated Organs and Systems 1</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/">Lectures</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/">Lecture notes</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>IOSI Reading the electrocardiogram</a></div></nav><h1 class="article-title">IOSI Reading the electrocardiogram</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-15T00:00:00.000Z">Dec 15, 2026</time><span>17 min read</span></p><ul class="tags"><li><a href="../../../../../tags/unav" class="internal tag-link">unav</a></li><li><a href="../../../../../tags/medicine" class="internal tag-link">medicine</a></li><li><a href="../../../../../tags/iosi" class="internal tag-link">iosi</a></li><li><a href="../../../../../tags/cardiovascular" class="internal tag-link">cardiovascular</a></li><li><a href="../../../../../tags/physiology" class="internal tag-link">physiology</a></li><li><a href="../../../../../tags/ecg" class="internal tag-link">ecg</a></li><li><a href="../../../../../tags/lecture-notes" class="internal tag-link">lecture-notes</a></li></ul></div></div><article class="popover-hint"><h1 id="iosi-reading-the-electrocardiogram">IOSI Reading the electrocardiogram<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#iosi-reading-the-electrocardiogram" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../../../../../Universidad-de-Navarra/Medical-Degree/Year-1/Transcripts/Integrated-Organs-And-Systems-1/ECG.txt" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/Transcripts/Integrated-Organs-And-Systems-1/ECG.txt">ECG</a> (automatic transcription, errors corrected). One file, the whole class, from “today we are going to do the theory of how we read this” to “see you on Thursday”.</li>
+<li><strong>Gaps:</strong> none in the teaching. <strong>The ten-minute break in the middle is recorded in full</strong>, roughly a quarter of the file, and is <strong>students talking among themselves</strong>. It is ignored, with one exception noted below.</li>
+<li><strong>One thing worth knowing from the break:</strong> several students spent it arguing about <strong>whether the S wave is depolarization or repolarization</strong>, and concluded among themselves that <strong>the whole QRS complex is ventricular depolarization</strong> and that <strong>S is still depolarization, negative only because of its direction</strong>, which is what the lecturer had said in section 4. <strong>They did not put the question to the lecturer.</strong> If it is still unclear, this is the point to ask about.</li>
+<li><strong>What comes next:</strong> <strong>“On Thursday we’ll spend the whole two hours just reading ECGs.”</strong></li>
+<li><strong>Two slips corrected silently:</strong> summarising the QRS he said <strong>“the first positive wave is the Q wave, the third positive wave is the R wave”</strong>, having twice given the correct version, which is <strong>Q is the first negative, R the first positive</strong>; and the heart-rate sequence <strong>300, 150, 100, 75, 60, 50</strong> is transcribed throughout as “300, 150, 175, 60”, with “100, 75” run together.</li>
+<li><strong>Transcription errors corrected:</strong> “ECG” (“NECG”, “B-CG”, “MCG”, “any CT”, “PCG”, “BCG”, “LCD”, “C-GC”), “leads” (“bits”, “P’s”, “lids”, “lipids”, “needs”, “lean leads” and “colon leads” for limb leads, “hand-loads”, “12-bit”, “the wrist” for the wrists where the electrodes go), “millivolts” (“the midi-force”), “25 mm per second” (“25 meters per second”, “25 ms per second”, “5 mm per second”), “QRS complex” (“P-Rose complex”, “P-Rex complex”, “PURS complex”, “2RS complex”, “AQS complex”, “URS”, “4S complex”, “Cux”, “to our X-complex”), “Q wave” (“QA”, “the few waves”, “the topological is the wave”), “R wave” (“the arm wave”, “an auto wave”, “a hard wave”, “the power wave”), “P wave” (“the key weight”, “the T wave” in several places where the context requires P, “the V wave”, “P-Ways”, “the p-value”, “the T-Pinkini”), “depolarization and repolarization” (“the temporalisation”, “regularization”, “the generalization”, “deep repolarization”), “sinus rhythm” (“sinus freedom”, “cybersweeter”, “sinus vertical”, “a sinusoid”, “cyber-streeting”, “sinus granibaria” for sinus bradycardia, “sinus tapythane” for sinus tachycardia), “bradycardia” (“radycardia”, “granibaria”), “SA node” (“the essay note”, “the sinus note”, “Simon Snow is in the right atrium”), “AV node” (“the AB node”, “the AV node” kept), “AV block / heart block” (“AD block”, “A-dib block”), “isoelectric” (“isoelectric” kept), “isodiphasic” (“isodipasic”, “iso-difasic”, “iso-dephasic”, “ISOB-passed”, “iso-deposit”, “isolated phasic”, “isoleophatic”, “antiphazic”, “an ISO”), “electrical axis of the heart” (“the electric elaxis”, “the electric galaxy”, “electric balances on the heart”, “the electrical acid”, “the electrical axon”, “electrical external heart”, “the election that passes our heart”), “axis deviation” (“extreme acceleration”, “extremistic deletion”), “chest leads / V or C leads” (“plexus lead”), “axillary midline” (“the X-Lin line”), “ischaemia” (“dyskidia”), “myocardial infarction” (“myocardial interaction”, “by viral infarction”, “by problem infraction”, “Prior-micron infraction”, “huge prior biocardial infarction”), “STEMI” (“stem”, “steady”, “STEM”), “non-STEMI” (“non-stem”, “non-steady”), “hypertrophy” (“hypertrophy” kept), “bundle of His” (“bundle of these”, “the father of his”), “Purkinje system” (“the pertinence system”), “end-diastolic volume” (“10-Led diastolic volume”), “atria / atrium” (“the HPM”, “the Asia”, “the ATIA”, “the HPM” for the atria), “expiration” (“excuration”), “beats per minute” (“distributors”, “80%”, “85%” where he means bpm), “pathological” (“mathematical”, “a fast myocardial interaction” for a past one), “necrosis / scar” (“scaric eventual”), “paediatrics” (“bariatrics”), “chest x-rays” (kept).</li>
+<li><strong>Transcription errors not settled:</strong> see the [verify] items in sections 3 and 11.</li>
+</ul>
+<h2 id="resources">Resources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#resources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>Slides: vault <a href="../../../../../Universidad-de-Navarra/Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-Slides/ECG(1).pdf" class="internal alias" data-slug="Universidad-de-Navarra/Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-Slides/ECG(1).pdf">ECG(1).pdf</a> (41 pages; <strong>the file header reads 10th December 2024</strong>, the previous year’s version). <strong>Only eight pages carry text: p1, 2, 6, 12, 26, 27</strong>, plus the section titles on p3-5, 7-11, 13, 15-18. <strong>The great majority of the deck is ECG tracings</strong>, which is the point of it: <strong>see the slides</strong>. <strong>Pages 19 to 41 are tracings with almost no text</strong>, including <strong>the two cases named on p26 and p27</strong>, and are the material for Thursday.</li>
+<li><strong>The two cases labelled on the slides:</strong> [S p26] <strong>“15 yo. National swimming team. No CV symptoms”</strong>; [S p27] <strong>“60 yo. Known previous MI. Where?”</strong></li>
+<li><strong>The epigraph he put on [S p2]</strong>, from <strong>Jérôme Lejeune, 1969</strong>: <em>“What an idea to want to suppress the patient when we do not know how to suppress the disease.”</em></li>
+<li>Related notes: <a href="../../../../../Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Biophysics-the-electrocardiogram" class="internal alias" data-slug="Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Biophysics-the-electrocardiogram">IOSI Biophysics the electrocardiogram</a> (the biophysics treatment of the same instrument: the dipole, Einthoven’s triangle and the derivation of the leads), <a href="../../../../../Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Cardiac-physiology-I-electrical-properties-of-the-heart" class="internal alias" data-slug="Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Cardiac-physiology-I-electrical-properties-of-the-heart">IOSI Cardiac physiology I electrical properties of the heart</a> (the action potentials and the conduction pathway he refers back to as “the very beginning, first lecture”), <a href="../../../../../Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Cardiac-physiology-VII-cardiac-cycle" class="internal alias" data-slug="Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Cardiac-physiology-VII-cardiac-cycle">IOSI Cardiac physiology VII cardiac cycle</a> (the mechanical events he contrasts the ECG with), <a href="../../../../../Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Radiological-anatomy-of-the-mediastinum-and-heart" class="internal alias" data-slug="Medical-Degree/Year-1/Integrated-Organs-and-Systems-1/Lectures/Lecture-notes/IOSI-Radiological-anatomy-of-the-mediastinum-and-heart">IOSI Radiological anatomy of the mediastinum and heart</a>.</li>
+</ul>
+<p>Marking: <strong>[Slides]</strong> = from the lecture slides. <strong>[check]</strong> = the lecturer conflicts with the slides (both given). <strong>[verify]</strong> = looks wrong or garbled, and no source settles it.</p>
+<h2 id="exam-flags-from-the-lecturer">Exam flags from the lecturer<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#exam-flags-from-the-lecturer" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>The whole point of the class is the method, not the findings.</strong> <strong>“ECG is always read the same way. Everyone reads the ECG exactly the same way.”</strong> He ran the full sequence <strong>five times</strong> on different tracings. The order is section 5.</li>
+<li><strong>Why he insists on deriving the electrical axis rather than memorizing tables:</strong> <strong>“once you understand how to determine the electrical axis of the heart, that means you’ve understood the 3D shape of the ECG.”</strong> He said <strong>the tables exist and can be googled, but that is not the aim</strong>.</li>
+<li><strong>The one thing he said is purely memory work:</strong> the <strong>sinus rhythm criteria</strong>. <strong>“Those are just numbers and it’s just about memorizing them.”</strong></li>
+<li><strong>What he set aside for now:</strong> <strong>aVR</strong> (“we won’t worry too much about aVR for the time being”); <strong>second and third degree AV block</strong>; <strong>the meaning of a wide QRS in tachycardia</strong> (“we’re not getting to the meaning of it, but just bear it in mind”); <strong>the T wave</strong> (“we won’t worry too much about the T wave”); <strong>the right-sided chest leads</strong>.</li>
+<li><strong>Thursday: two full hours of reading ECGs.</strong></li>
+</ul>
+<h2 id="1-what-an-ecg-is-and-what-it-is-not">1. What an ECG is, and what it is not<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-what-an-ecg-is-and-what-it-is-not" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>“The ECG is just the reading of what is electrically happening in the heart.”</strong> It takes the course <strong>back to the first lecture: action potentials and conduction.</strong></li>
+<li><strong>The distinction he said is very important to keep separate:</strong> <strong>the ECG is electricity; it is not an image.</strong> To see the heart’s <strong>mechanical</strong> behaviour you need imaging, <strong>ultrasound being the easiest</strong>, or the <strong>MRI</strong> shown in the radiology classes.</li>
+<li><strong>Electrical and mechanical events are coupled but not equivalent:</strong> <strong>everything in the cardiac cycle, the haemodynamics, pressures and volumes, is preceded by something electrical.</strong> <strong>“The ventricle will not contract if there is no QRS complex. But having a QRS complex does not necessarily mean that the ventricle is going to contract.”</strong></li>
+</ul>
+<h2 id="2-the-twelve-leads">2. The twelve leads<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-the-twelve-leads" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th><strong>Limb leads</strong></th><th><strong>Chest leads</strong></th></tr></thead><tbody><tr><td>Names</td><td><strong>I, II, III, aVR, aVL, aVF</strong></td><td><strong>V1 to V6</strong>, also written <strong>C1 to C6</strong>; <strong>“C or V is exactly the same thing”</strong></td></tr><tr><td>Plane</td><td><strong>Coronal view</strong> of the heart</td><td><strong>Transverse view</strong></td></tr><tr><td>Coverage</td><td><strong>360 degrees</strong></td><td><strong>Roughly half of it</strong>, because <strong>there are no right-sided leads</strong>. <strong>“We don’t care about the right side”</strong>, which he set aside</td></tr></tbody></table></div>
+<ul>
+<li><strong>Each lead is a different point of view of the same event.</strong> <strong>“Anything happening on the same vertical line is the same heartbeat. We are recording the same event, just looking at it from a different point of view.”</strong></li>
+<li><strong>The sign convention, which underlies everything else:</strong> <strong>positive means electricity coming towards your point of view; negative means going away from it; zero means either no electricity, or equal amounts coming and going, so that you are perpendicular to that axis.</strong></li>
+<li><strong>A wave you cannot see still exists.</strong> <strong>“Even if you don’t see a wave, that doesn’t mean the wave does not exist. It just means that on that specific lead you’re not seeing it.”</strong> If a wave is missing in one lead, <strong>look at the others on the same vertical line</strong>.</li>
+<li><strong>The order of the leads on the printout is always the same</strong>, and matters, because <strong>groups of leads view particular walls</strong>.</li>
+</ul>
+<h3 id="territories">Territories<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#territories" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Group</th><th>Wall</th></tr></thead><tbody><tr><td><strong>II, III, aVF</strong></td><td><strong>Inferior</strong>, the bottom of the heart</td></tr><tr><td>Others, as he listed them</td><td><strong>High lateral</strong>, <strong>low lateral</strong>, <strong>anterior</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>A problem in one wall usually shows in all the leads of its group</strong>, with <strong>the size of the change varying between them</strong>. <strong>“Each part is related to one part.”</strong></li>
+<li><strong>aVR is the exception</strong>: <strong>it is opposite to the rest</strong>, and he deliberately deferred it.</li>
+</ul>
+<h2 id="3-checking-the-recording-before-reading-it">3. Checking the recording before reading it<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-checking-the-recording-before-reading-it" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Three things to verify on every ECG before interpreting anything.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Check</th><th>What it should be</th></tr></thead><tbody><tr><td><strong>All twelve leads present</strong></td><td></td></tr><tr><td><strong>Amplitude calibration</strong></td><td><strong>A square or rectangle at the start or end of the trace.</strong> <strong>The y-axis is millivolts</strong></td></tr><tr><td><strong>Paper speed</strong></td><td><strong>25 mm per second.</strong> <strong>If the x-axis is not the standard one you cannot count squares for the heart rate</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>The grid:</strong> <strong>big squares, each containing five small squares.</strong></li>
+<li><strong>[check] the size of a square.</strong> He said <strong>a big square is one centimetre and a small square 0.2 cm</strong>. <strong>[S p12] gives the QRS duration limit as ”&lt; 0,10 sec (0,5 big square)”</strong>, which at <strong>25 mm/s</strong> makes <strong>a big square 5 mm, not 10 mm</strong>. <strong>The slide’s time equivalences are the ones used throughout the class</strong>, so work from those; <strong>[verify] his centimetre figures.</strong></li>
+</ul>
+<h2 id="4-the-waves-intervals-and-segments">4. The waves, intervals and segments<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-the-waves-intervals-and-segments" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>What it is</th><th>What it represents</th></tr></thead><tbody><tr><td><strong>P wave</strong></td><td><strong>The beginning of the ECG</strong></td><td><strong>Depolarization of the atria</strong></td></tr><tr><td><strong>QRS complex</strong></td><td><strong>Q is the first negative wave, R the first positive, S the negative wave after R</strong></td><td><strong>Depolarization of the ventricles</strong></td></tr><tr><td><strong>T wave</strong></td><td></td><td><strong>Repolarization of the ventricles</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>Not every lead shows every wave.</strong> <strong>“Sometimes you might not have a Q wave: it might be just RS. Sometimes you might not have an S wave: it might be just QR.”</strong> <strong>The names depend on sign and order, not on being present.</strong></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Interval or segment</th><th>From, to</th></tr></thead><tbody><tr><td><strong>PR interval</strong></td><td><strong>The beginning of the P wave to the beginning of the QRS complex</strong></td></tr><tr><td><strong>PR segment</strong></td><td><strong>The end of the P wave to the beginning of the QRS complex</strong></td></tr><tr><td><strong>RR interval, PP interval</strong></td><td>Between successive R waves, or successive P waves</td></tr><tr><td><strong>ST segment</strong></td><td><strong>The end of the QRS complex to the beginning of the T wave</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>“The interval is all of it; the segment is just a part of the interval.”</strong></li>
+<li><strong>What the PR segment represents: the AV node.</strong> The sequence is <strong>SA node, internal pathways, then the AV node, which exists to delay the action potential</strong> between atria and ventricles. <strong>So the PR segment tells us whether there is too much or not enough delay between atrium and ventricle.</strong></li>
+<li><strong>What the ST segment is for: ischaemia.</strong> It is <strong>the one he said we will always be looking at</strong>.</li>
+</ul>
+<h2 id="5-the-reading-algorithm">5. The reading algorithm<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-the-reading-algorithm" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>He stated this order and then repeated the whole thing on five tracings.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Step</th><th>What</th><th>Which leads</th></tr></thead><tbody><tr><td><strong>1</strong></td><td><strong>Are we in sinus rhythm?</strong> Heart rate, P waves, PR interval, P wave polarity</td><td><strong>Best checked in lead II</strong></td></tr><tr><td><strong>2</strong></td><td><strong>The electrical axis of the heart</strong></td><td><strong>Only the limb leads</strong></td></tr><tr><td><strong>3</strong></td><td><strong>Pathological Q waves</strong></td><td><strong>All twelve leads</strong></td></tr><tr><td><strong>4</strong></td><td><strong>The ST segment: elevated, depressed or normal</strong></td><td><strong>All twelve leads</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>If step 3 or step 4 is abnormal, go back to the territory map</strong> and identify <strong>which wall</strong> the affected leads view.</li>
+</ul>
+<h2 id="6-sinus-rhythm-s-p6">6. Sinus rhythm [S p6]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-sinus-rhythm-s-p6" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>Sinus rhythm means the SA node is starting everything.</strong> All the criteria are checked every time.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Criterion [S p6]</th><th></th></tr></thead><tbody><tr><td><strong>HR 60 to 100</strong></td><td></td></tr><tr><td><strong>P waves precede QRS</strong></td><td></td></tr><tr><td><strong>P wave positive in II, III, aVF, V3 to V6; negative in aVR</strong></td><td>In the other leads <strong>it can be either, and it does not matter</strong></td></tr><tr><td><strong>PP intervals constant</strong></td><td></td></tr><tr><td><strong>PR interval constant, 0.10 to 0.20 sec, 0.5 to 1 big square</strong></td><td></td></tr></tbody></table></div>
+<ul>
+<li><strong>The two schools on the second criterion:</strong> one says <strong>every QRS is preceded by a P wave</strong>, the other that <strong>every P wave is followed by a QRS</strong>. <strong>“Exactly the same thing. I don’t care.”</strong></li>
+<li><strong>Rate outside 60 to 100 is not by itself pathological.</strong> <strong>If every other criterion is met</strong>, it is <strong>sinus bradycardia</strong> or <strong>sinus tachycardia</strong>.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Physiological example</th><th></th></tr></thead><tbody><tr><td><strong>Sinus bradycardia</strong></td><td><strong>Athletes.</strong> “Everything will be normal except the rate”</td></tr><tr><td><strong>Sinus tachycardia</strong></td><td><strong>Children</strong>, who normally have higher heart rates than adults</td></tr></tbody></table></div>
+<ul>
+<li><strong>Why lead II is the rhythm lead:</strong> <strong>it sits at 60 degrees</strong>, and is <strong>the best lead in which to see the P wave</strong>. <strong>On many printouts there is a fourth line below the twelve leads which is just lead II</strong>, for exactly this reason.</li>
+<li><strong>Two normal P wave variants:</strong> <strong>two small humps</strong>, when there is <strong>a short delay between right and left atrium</strong>, bearing in mind <strong>the SA node is in the right atrium</strong>; and <strong>a wave with a positive and a negative component</strong> in some leads, <strong>depending on where you are looking from</strong>.</li>
+</ul>
+<h2 id="7-heart-rate">7. Heart rate<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#7-heart-rate" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>Two methods.</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Method</th><th>How</th></tr></thead><tbody><tr><td><strong>Measured</strong></td><td><strong>Measure the distance between one wave and the next</strong>, usually <strong>between QRS complexes because they are the largest and easiest to see</strong>, <strong>divide by the paper speed</strong> and calculate. <strong>This is what the machine does</strong></td></tr><tr><td><strong>Counted</strong></td><td><strong>Find a QRS complex aligned with a bold line</strong>, then <strong>count the bold lines to the next QRS</strong></td></tr></tbody></table></div>
+<p><strong>The counting sequence:</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Next QRS falls on line</th><th>Rate</th></tr></thead><tbody><tr><td>1st</td><td><strong>300</strong></td></tr><tr><td>2nd</td><td><strong>150</strong></td></tr><tr><td>3rd</td><td><strong>100</strong></td></tr><tr><td>4th</td><td><strong>75</strong></td></tr><tr><td>5th</td><td><strong>60</strong></td></tr><tr><td>6th</td><td><strong>50</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>The point is the range, not the number.</strong> <strong>“We don’t care if it’s 65 or 68. We just need to check it is roughly between 60 and 100.”</strong></li>
+<li><strong>Always pick a QRS aligned with a bold line</strong>, otherwise <strong>you are counting from the middle of a square</strong>.</li>
+<li><strong>Normal physiological variation:</strong> the rate <strong>varies slightly between inspiration and expiration</strong>, <strong>because of the negative pressure inside the chest</strong>, so <strong>successive intervals are not exactly equal</strong>.</li>
+</ul>
+<h2 id="8-the-electrical-axis-of-the-heart">8. The electrical axis of the heart<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#8-the-electrical-axis-of-the-heart" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>What it is:</strong> <strong>the sum of all the electrical vectors in the heart, giving one vector</strong>, so <strong>roughly from where to where the electricity is going</strong>.</li>
+<li><strong>Why it reflects the ventricles:</strong> <strong>the amount of electricity in the ventricle is far higher than in the atrium</strong>, so <strong>the QRS complex dominates</strong>. And <strong>the left ventricle contributes more than the right, because its muscle is thicker</strong>.</li>
+<li><strong>The normal axis is between −30 and +90 degrees</strong> [S p12].</li>
+</ul>
+<h3 id="the-degrees-map">The degrees map<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-degrees-map" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Lead I is 0 degrees</strong>; <strong>its opposite is 180 degrees</strong>. <strong>Going towards the right gives positive degrees: 30, 60, 90.</strong> <strong>Going towards the left gives negative degrees: −30, −60, −90.</strong> <strong>Lead II is 60 degrees.</strong></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>Range</th></tr></thead><tbody><tr><td><strong>Normal</strong></td><td><strong>−30 to +90</strong></td></tr><tr><td><strong>Left axis deviation</strong></td><td><strong>−30 to −90</strong></td></tr><tr><td><strong>Right axis deviation</strong></td><td><strong>+90 to 180</strong></td></tr><tr><td><strong>Extreme axis deviation</strong></td><td>The remainder</td></tr></tbody></table></div>
+<ul>
+<li><strong>What extreme deviation means</strong>, in his order of likelihood: <strong>most probably the electrodes have been misplaced</strong>, for instance <strong>the left arm lead put on the right arm, or a leg lead on a wrist</strong>, since <strong>the machine simply uses the readings it is given</strong>. Otherwise, <strong>something very abnormal, for example a large prior myocardial infarction</strong>, because <strong>a necrotic area generates no action potential at all: “it’s just a scar that is there.”</strong></li>
+</ul>
+<h3 id="the-three-step-method">The three-step method<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-three-step-method" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>Isoelectric is not isodiphasic.</strong> <strong>Isoelectric means zero. Isodiphasic means equal amounts of the two phases</strong>, that is <strong>the same quantity of positive and of negative current</strong>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Step</th><th>What to do</th></tr></thead><tbody><tr><td><strong>1</strong></td><td><strong>In the limb leads only</strong>, find <strong>an isodiphasic QRS complex</strong>. Your point of view there is <strong>perpendicular to the axis</strong></td></tr><tr><td><strong>2</strong></td><td><strong>Go to the lead perpendicular to that one.</strong> That lead <strong>is aligned with the electrical axis</strong></td></tr><tr><td><strong>3</strong></td><td><strong>On that lead, is the QRS positive or negative?</strong> <strong>Positive: the axis points towards it. Negative: the axis is on the opposite side</strong></td></tr></tbody></table></div>
+<p><strong>The worked examples he ran:</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Isodiphasic in</th><th>Perpendicular lead</th><th>QRS there</th><th>Axis</th></tr></thead><tbody><tr><td><strong>aVL</strong></td><td><strong>Lead II</strong></td><td><strong>Positive</strong></td><td><strong>+60</strong></td></tr><tr><td><strong>aVL</strong></td><td><strong>Lead II</strong></td><td>Negative</td><td><strong>−120</strong>, extreme deviation</td></tr><tr><td><strong>aVR</strong></td><td><strong>Lead III</strong></td><td><strong>Positive</strong></td><td><strong>+120</strong></td></tr><tr><td><strong>aVR</strong></td><td><strong>Lead III</strong></td><td>Negative</td><td><strong>−60</strong></td></tr><tr><td><strong>Lead III</strong></td><td><strong>aVR</strong></td><td><strong>Negative</strong></td><td><strong>−30</strong>, normal</td></tr></tbody></table></div>
+<ul>
+<li><strong>A student asked about an isodiphasic complex in V4.</strong> <strong>It means nothing for the axis.</strong> <strong>The axis is a coronal measurement and the chest leads are transverse</strong>, so <strong>they are different planes</strong>. <strong>“You will pretty much always have an isodiphasic QRS complex somewhere in the chest leads”</strong>, because of the normal progression of section 12.</li>
+</ul>
+<h2 id="9-the-qrs-complex-s-p12">9. The QRS complex [S p12]<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#9-the-qrs-complex-s-p12" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Property [S p12]</th><th>Normal</th></tr></thead><tbody><tr><td><strong>Amplitude in chest leads</strong></td><td><strong>8 to 30 mm</strong>, which he gave as <strong>up to about three big squares</strong></td></tr><tr><td><strong>Largest RS amplitude</strong></td><td><strong>&lt; 35 mm</strong>, his <strong>three and a half big squares</strong></td></tr><tr><td><strong>Duration</strong></td><td><strong>&lt; 0.10 sec</strong>, that is <strong>half a big square</strong></td></tr><tr><td><strong>Axis</strong></td><td><strong>−30 to +90</strong></td></tr><tr><td><strong>Q waves</strong></td><td><strong>No pathological Q wave</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>What a large QRS means:</strong> <strong>ventricular hypertrophy</strong>. <strong>A thicker ventricle means more muscle, more electricity, a bigger deflection.</strong> <strong>Typically seen in hypertensive patients.</strong></li>
+<li><strong>Why the width matters:</strong> it becomes important <strong>in tachycardias</strong>, where <strong>you always look at whether the QRS is narrow or wide</strong>. He deferred the meaning.</li>
+<li><strong>Shapes:</strong> <strong>all the shapes can appear, and they do not all mean disease.</strong> Two he named:</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Shape</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>A single large negative deflection</strong></td><td>Consider <strong>a huge Q wave</strong>, which is <strong>pathological</strong>; <strong>check the neighbouring leads</strong></td></tr><tr><td><strong>Positive, negative, positive</strong></td><td><strong>Typically a bundle branch block</strong>, a <strong>delay in the bundle of His</strong>. <strong>Not necessarily pathological</strong></td></tr></tbody></table></div>
+<h2 id="10-pathological-q-waves">10. Pathological Q waves<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#10-pathological-q-waves" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Definition, either of:</strong> <strong>wider than one small square</strong>, or <strong>deeper than 25% of the R wave</strong>.</li>
+<li><strong>What it means: the patient has had a myocardial infarction.</strong> <strong>“Q waves: there is necrosis in the heart, there is a scar in the heart.”</strong></li>
+<li><strong>It appears in some leads and not others, depending on which wall is affected</strong>, which is why <strong>the territory map matters</strong>.</li>
+<li><strong>The trap he corrected repeatedly:</strong> <strong>in a lead where everything is inverted, a downward deflection is not a Q wave.</strong> <strong>“If you’ve got a negative P and a negative T, that’s not a Q wave, that’s an R wave. It’s just an R wave upside down.”</strong> <strong>aVR is the standard case</strong>, since <strong>one of the sinus criteria is a negative P wave there</strong>.</li>
+<li><strong>Another trap: the transition between leads.</strong> <strong>Where the printout changes from one lead to the next, the isoelectric line can shift</strong>, for reasons including <strong>an electrode that is not well stuck</strong>. <strong>“The place where you change leads is always a place where you don’t read it.”</strong> <strong>Look at the next heartbeat instead.</strong></li>
+</ul>
+<h2 id="11-the-st-segment">11. The ST segment<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#11-the-st-segment" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Normally aligned with the isoelectric line</strong>, that is <strong>the zero line, where no current is being recorded</strong>.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Finding</th><th>Name</th></tr></thead><tbody><tr><td><strong>ST elevation</strong></td><td><strong>STEMI</strong>, which he expanded as <strong>ST elevated myocardial infarction</strong></td></tr><tr><td><strong>ST depression</strong></td><td><strong>non-STEMI</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>His point on the naming:</strong> <strong>we do not say “ST depressed myocardial infarction”; we say ST elevated or non-ST elevated.</strong> <strong>“That would be too easy.”</strong></li>
+<li><strong>The contrast with the Q wave, which he drew explicitly:</strong></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>What it tells you</th></tr></thead><tbody><tr><td><strong>Pathological Q wave</strong></td><td><strong>The patient has suffered an infarction.</strong> There is <strong>necrosis, a scar</strong></td></tr><tr><td><strong>ST segment change</strong></td><td><strong>The patient is suffering infarction now.</strong> There is <strong>current ischaemia, a lack of oxygen supply</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>Elevation and depression are relative to the polarity of that lead.</strong> <strong>In a lead where the QRS and T are negative, such as aVR, what looks like depression is elevation, and the reverse.</strong> <strong>“They’re just looking at it from the opposite side.”</strong> <strong>So always check first whether the waves in that lead are positive or negative.</strong></li>
+<li><strong>[verify] the threshold.</strong> Dismissing a one-small-square shift as neither, he gave figures for what would count, transcribed as <strong>“four small squares elevation, three small squares depression”</strong>. <strong>The numbers do not survive the transcription cleanly and the slides do not give them.</strong></li>
+</ul>
+<h2 id="12-the-chest-leads-and-the-normal-progression">12. The chest leads and the normal progression<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#12-the-chest-leads-and-the-normal-progression" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>The six electrodes run from beside the sternum on the right across to the axillary midline</strong>, so <strong>each view sits next to the last</strong>, giving <strong>the transverse plane</strong>.</li>
+<li><strong>They all record the same electricity, from different points of view.</strong></li>
+<li><strong>The normal progression:</strong> <strong>the QRS starts negative in V1 and becomes positive by V6.</strong> <strong>This is shape, not time.</strong></li>
+<li><strong>Why:</strong> <strong>the V5 point of view looks at what is happening between the bundle of His and the left ventricle</strong>, <strong>the main ventricle</strong>, whereas <strong>V1 is opposite to it</strong>.</li>
+<li><strong>The same progression affects the P wave:</strong> <strong>negative in V1, isodiphasic in the middle, positive by V3 onwards</strong>, as the point of view swings across the chest.</li>
+</ul>
+<h2 id="13-the-pr-interval-and-av-block">13. The PR interval and AV block<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#13-the-pr-interval-and-av-block" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>A PR interval longer than one big square is an AV block</strong>, specifically <strong>first degree AV block</strong>, also called <strong>first degree heart block</strong>. He deferred second and third degree.</li>
+<li><strong>Why the delay matters:</strong> <strong>the job of the atria is to prime the ventricles</strong>, contributing <strong>the last 10 to 20% of the end-diastolic volume</strong>, <strong>the volume at the end of diastole just before contraction</strong>. <strong>Good priming needs correct timing between atrial and ventricular contraction</strong>, so <strong>a prolonged PR interval degrades it</strong>.</li>
+<li><strong>First degree block can to some extent be physiological.</strong></li>
+</ul>
+<h2 id="14-the-t-wave">14. The T wave<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#14-the-t-wave" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Repolarization of the ventricles.</strong></li>
+<li><strong>He deliberately did not develop it:</strong> <strong>“we won’t worry too much about the T wave.”</strong></li>
+<li><strong>It is sometimes not visible</strong>, in which case <strong>look at the other leads on the same vertical line</strong>, and <strong>you can still infer where the ST segment ends</strong>.</li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-122" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#iosi-reading-the-electrocardiogram" data-for="iosi-reading-the-electrocardiogram">IOSI Reading the electrocardiogram</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="depth-1"><a href="#resources" data-for="resources">Resources</a></li><li class="depth-1"><a href="#exam-flags-from-the-lecturer" data-for="exam-flags-from-the-lecturer">Exam flags from the lecturer</a></li><li class="depth-1"><a href="#1-what-an-ecg-is-and-what-it-is-not" data-for="1-what-an-ecg-is-and-what-it-is-not">1. What an ECG is, and what it is not</a></li><li class="depth-1"><a href="#2-the-twelve-leads" data-for="2-the-twelve-leads">2. The twelve leads</a></li><li class="depth-2"><a href="#territories" data-for="territories">Territories</a></li><li class="depth-1"><a href="#3-checking-the-recording-before-reading-it" data-for="3-checking-the-recording-before-reading-it">3. Checking the recording before reading it</a></li><li class="depth-1"><a href="#4-the-waves-intervals-and-segments" data-for="4-the-waves-intervals-and-segments">4. The waves, intervals and segments</a></li><li class="depth-1"><a href="#5-the-reading-algorithm" data-for="5-the-reading-algorithm">5. The reading algorithm</a></li><li class="depth-1"><a href="#6-sinus-rhythm-s-p6" data-for="6-sinus-rhythm-s-p6">6. Sinus rhythm [S p6]</a></li><li class="depth-1"><a href="#7-heart-rate" data-for="7-heart-rate">7. Heart rate</a></li><li class="depth-1"><a href="#8-the-electrical-axis-of-the-heart" data-for="8-the-electrical-axis-of-the-heart">8. The electrical axis of the heart</a></li><li class="depth-2"><a href="#the-degrees-map" data-for="the-degrees-map">The degrees map</a></li><li class="depth-2"><a href="#the-three-step-method" data-for="the-three-step-method">The three-step method</a></li><li class="depth-1"><a href="#9-the-qrs-complex-s-p12" data-for="9-the-qrs-complex-s-p12">9. The QRS complex [S p12]</a></li><li class="depth-1"><a href="#10-pathological-q-waves" data-for="10-pathological-q-waves">10. Pathological Q waves</a></li><li class="depth-1"><a href="#11-the-st-segment" data-for="11-the-st-segment">11. The ST segment</a></li><li class="depth-1"><a href="#12-the-chest-leads-and-the-normal-progression" data-for="12-the-chest-leads-and-the-normal-progression">12. The chest leads and the normal progression</a></li><li class="depth-1"><a href="#13-the-pr-interval-and-av-block" data-for="13-the-pr-interval-and-av-block">13. The PR interval and AV block</a></li><li class="depth-1"><a href="#14-the-t-wave" data-for="14-the-t-wave">14. The T wave</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../../../../../Medical-Degree/Year-1/Transcripts/Transcript-log" class="internal">Transcript log</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../../../../postscript.js" type="module" data-persist="true"></script></html>
